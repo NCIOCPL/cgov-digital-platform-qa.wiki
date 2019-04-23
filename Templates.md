@@ -1,6 +1,6 @@
 ### Test Case Template
 ***
-#### Test Case: < name >
+#### Test Case: < name > (ex: Test Case: Verify Lead Image)
 
 #### Requirement Reference:
 * < //link >
