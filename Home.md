@@ -2,7 +2,10 @@ Welcome to the wiki!
 
 The Page will be used for QA team status, risk/issues and action items
 ***
-
+### Status
+- [ ] - 
+### Risks/Issues
+- [ ] - 
 ### Action Items
 - [ ] - Create all Test cases/YAML content requests issues in QA Github (George)
 - [ ] - Define new Project and add all issues (George)
