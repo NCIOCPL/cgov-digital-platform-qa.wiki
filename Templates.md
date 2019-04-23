@@ -1,14 +1,14 @@
 1. Test Case template
 
-# Pre-requisites
+## Pre-requisites
 * pre-condition
 
-# Content Types Covered:
+## Content Types Covered:
 * Type 1
 * Type 2
 * Type 3
 
-# Steps:
+## Steps:
 1. Step
 2. Step
 3. Step
