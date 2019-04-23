@@ -1,17 +1,17 @@
-# Test Case Template
+## Test Case Template
 
 
-Test Case: #<name>
+###Test Case: #<name>
 
-## Pre-requisites
+### Pre-requisites
 * pre-condition
 
-## Content Types Covered:
+### Content Types Covered:
 * Type 1
 * Type 2
 * Type 3
 
-## Steps:
+### Steps:
 1. Step
 2. Step
 3. Step
@@ -20,9 +20,9 @@ Depends on Issue #<number>
 
 
 ***
-# YAML Content Template
+## YAML Content Template
 
-YAML Content Request 
+###YAML Content Request 
 
 Content Type: (e.g. Article, Bibliography, etc)
 Live Site URL: https://www.cancer.gov/...
