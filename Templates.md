@@ -1,4 +1,4 @@
-1. Test Case: <name>
+1. Test Case: #<name>
 
 ## Pre-requisites
 * pre-condition
