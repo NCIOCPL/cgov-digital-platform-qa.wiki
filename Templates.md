@@ -7,9 +7,9 @@
 * pre-condition
 
 #### Content Types Covered:
-* Type 1
-* Type 2
-* Type 3
+- [ ] Type 1
+- [ ] Type 2
+- [ ] Type 3
 
 #### Steps:
 1. Step
