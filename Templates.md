@@ -1,4 +1,4 @@
-1. Test Case template
+1. Test Case: <name>
 
 ## Pre-requisites
 * pre-condition
@@ -17,3 +17,9 @@ Depends on Issue #<number>
 
 
 ***
+
+2. YAML Content Request 
+
+Content Type: (e.g. Article, Bibliography, etc)
+Live Site URL: https://www.cancer.gov/...
+
