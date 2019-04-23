@@ -24,7 +24,7 @@ Depends on Issue #<number>
 ***
 ### YAML Content Template
 
-#### YAML Content Request < name >
+#### YAML Content Request < name > (ex: YAML Content Request for Date display - Infographic)
 
 Content Type: (e.g. Article, Bibliography, etc)
 Live Site URL: https://www.cancer.gov/...
