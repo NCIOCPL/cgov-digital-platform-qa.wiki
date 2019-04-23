@@ -1,7 +1,7 @@
 ## Test Case Template
 
 
-### Test Case: #<name>
+### Test Case: < name >
 
 ### Pre-requisites
 * pre-condition
