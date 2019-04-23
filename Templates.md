@@ -1,7 +1,7 @@
 ## Test Case Template
 
 
-###Test Case: #<name>
+### Test Case: #<name>
 
 ### Pre-requisites
 * pre-condition
@@ -22,7 +22,7 @@ Depends on Issue #<number>
 ***
 ## YAML Content Template
 
-###YAML Content Request 
+### YAML Content Request 
 
 Content Type: (e.g. Article, Bibliography, etc)
 Live Site URL: https://www.cancer.gov/...
