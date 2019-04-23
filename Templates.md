@@ -22,7 +22,7 @@ Depends on Issue #<number>
 ***
 ### YAML Content Template
 
-#### YAML Content Request 
+#### YAML Content Request < name >
 
 Content Type: (e.g. Article, Bibliography, etc)
 Live Site URL: https://www.cancer.gov/...
