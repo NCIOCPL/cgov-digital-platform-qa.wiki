@@ -7,8 +7,8 @@ The Page will be used for QA team status, risk/issues and action items
 ### Risks/Issues
 - [ ] - 
 ### Action Items
-- [X] - Create all Test cases/YAML content requests issues in QA Github (George)
-- [ ] - Define new Project and add all issues (George)
+[ ] - Create all Test cases/YAML content requests issues in QA Github (George)
+- [ ] - Define new Project and add all issues (George) 
 - [ ] - Move Existing Manual/Automated Testscases from L: Drive 
 - [ ] - Create Folder in Source Code repository to add QA project files (George)
 - [ ] -
