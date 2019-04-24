@@ -3,7 +3,7 @@ Welcome to the wiki!
 The Page will be used for QA team status, risk/issues and action items
 ***
 ### Status
-- [ ] - 
+- [] - 
 ### Risks/Issues
 - [ ] - 
 ### Action Items
