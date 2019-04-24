@@ -4,7 +4,8 @@ The Page will be used for QA team status, risk/issues and action items
 ***
 
 ### Status
-- [ ]
+- [x] This is a complete item
+- [ ] This is an incomplete item
 
 ### Risks/Issues
 - [ ] - 
