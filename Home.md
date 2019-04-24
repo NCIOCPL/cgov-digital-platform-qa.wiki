@@ -3,7 +3,7 @@ Welcome to the wiki!
 The Page will be used for QA team status, risk/issues and action items
 ***
 ### Status
-- [] - 
+- [ ] Test Case: Verify Intro Text #20
 ### Risks/Issues
 - [ ] - 
 ### Action Items
