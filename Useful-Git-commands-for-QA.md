@@ -82,24 +82,24 @@ then:
 * `cd ..` - Move up a level
 * `mkdir "dirname" `- will create a sub directory of the current directory with a name dirname
 * `touch "index.html" `- This will create an empty file called index.html in the active directory
-* ` pwd `- Print the working directory
+* `pwd `- Print the working directory
 * `:Q or Ctr + C `- Getting out of VIM
-* ` ctl + A `- go to beginning
+* `ctl + A `- go to beginning
 * `ctl + E` - go to end
-* ` ctl + W` - Remove the word before
-
+* `ctl + W` - Remove the word before
 
 ### Grep commands
-`grep -rl “text”`
+* `grep -rl “text”`
+
 ### Vim commands
 Hit the Esc key to enter "Command mode". Then you can type : to enter "Command-line mode". A colon (:) will appear at the bottom of the screen and you can type in one of the following commands. To execute a command, press the Enter key.
-`:q` to quit (short for :quit)
-`:q!` to quit without saving (short for :quit!)
-`:wq` to write and quit
-`:wq!` to write and quit even if file has only read permission (if file does not have write permission: force write)
-`:x` to write and quit (similar to :wq, but only write if there are changes)
-`:exit` to write and exit (same as :x)
-`:qa` to quit all (short for :quitall)
+* `:q` to quit (short for :quit)
+* `:q!` to quit without saving (short for :quit!)
+* `:wq` to write and quit
+* `:wq!` to write and quit even if file has only read permission (if file does not have write permission: force write)
+* `:x` to write and quit (similar to :wq, but only write if there are changes)
+* `:exit` to write and exit (same as :x)
+* `:qa` to quit all (short for :quitall)
 
 You can also exit Vim directly from "Command mode" by typing ZZ to save and quit (same as :x) or ZQ to just quit (same as :q!). (Note that case is important here. ZZ and zz do not mean the same thing.)
 
@@ -118,12 +118,11 @@ Vim has extensive help - that you can access with the :help command - where you 
 * Reset the upstream branch for the new-name local branch.
 * Switch to the branch and then:
 * `git push origin -u new-name
-* Or you as a fast way to do that, you can use these 3 steps: command in your terminal
-* `git branch -m old_branch new_branch`         # Rename branch locally    
 
-`git push origin  :old_branch`                # Delete the old branch    
-
-`git push --set-upstream origin new_branch`   # Push the new branch, set local branch to track the new remote
+Or you as a fast way to do that, you can use these 3 steps: command in your terminal
+* `git branch -m old_branch new_branch` -Rename branch locally    
+* `git push origin  :old_branch` -Delete the old branch    
+* `git push --set-upstream origin new_branch` -Push the new branch, set local branch to track the new remote
 
 
 
