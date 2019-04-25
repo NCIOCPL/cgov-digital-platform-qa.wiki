@@ -1,6 +1,6 @@
 Welcome to the wiki!
 
-The Page will be used for QA team status, risk/issues and action items
+This Page will be used for QA team status, risk/issues and action items
 ***
 
 
