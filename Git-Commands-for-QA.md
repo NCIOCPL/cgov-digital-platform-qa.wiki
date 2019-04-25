@@ -1,4 +1,5 @@
-#### (Assuming the branch you’re developing against is already checked out….)
+
+**(Assuming the branch you’re developing against is already checked out….)**
 
 1. Finish whatever you’re doing. (e.g. If  you’re working on a test case, get that working first.)
 2. Commit *and push* your current changes.
@@ -21,8 +22,8 @@ then:
 
 ***
 
-## Git Commands
-#### Creating a repository
+# Git Commands
+### Creating a repository
 * `git init [project name]` - to create a repository from a local code base
 * `git clone` https://github.com/nciocpl/wcms-front-end.git - Create a new copy of a repository in the current directory
 
