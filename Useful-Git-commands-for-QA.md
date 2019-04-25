@@ -109,13 +109,17 @@ Vim has extensive help - that you can access with the :help command - where you 
 
 ### Rename your local branch.
 If you are on the branch you want to rename:
-*`git branch -m new-name`
+* `git branch -m new-name`
+
 If you are on a different branch:
-*`git branch -m old-name new-name`
+* `git branch -m old-name new-name`
+
 Delete the old-name remote branch and push the new-name local branch.
-`git push origin :old-name new-name`
+* `git push origin :old-name new-name`
+
 Reset the upstream branch for the new-name local branch.
 Switch to the branch and then:
+
 * `git push origin -u new-name`
 
 Or you as a fast way to do that, you can use these 3 steps: command in your terminal
