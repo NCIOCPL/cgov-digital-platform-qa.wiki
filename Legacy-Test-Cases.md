@@ -11,7 +11,6 @@
 * [legacy-test-cases/Test Cases for Kraken.xlsx](legacy-test-cases/Test+Cases+for+Kraken.xlsx)
 * [legacy-test-cases/Abyssinian](legacy-test-cases/Abyssinian)
 * [legacy-test-cases/Abyssinian/6.6ManualTestPackage.xls](legacy-test-cases/Abyssinian/6.6ManualTestPackage.xls)
-* [legacy-test-cases/~$Test Cases for Athena.xlsx](legacy-test-cases/~$Test+Cases+for+Athena.xlsx)
 * [legacy-test-cases/TestCases_CTS Boulevardier.xlsx](legacy-test-cases/TestCases_CTS+Boulevardier.xlsx)
 * [legacy-test-cases/Bombay](legacy-test-cases/Bombay)
 * [legacy-test-cases/Bombay/BombayManualTestPackage.xls](legacy-test-cases/Bombay/BombayManualTestPackage.xls)
