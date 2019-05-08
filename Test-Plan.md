@@ -1,0 +1,55 @@
+
+## Test Scenarios
+***
+## In Progress:
+
+* Lead Image / PromotionalImage - **Supriya**
+* Search Engine Restriction - **Nadia**
+* Left navigation - **George**
+
+## In Queue:
+* On This Page
+    * Article
+    * o	PDQ Cancer Info Summaries
+* Media links for related resources
+* Page Title
+* Browser Title
+* Card Title
+    * Home/landing page primary and secondary feature cards
+    * Inline feature cards
+    * If no card title exists, the browser title should appear
+
+
+
+
+
+***
+
+
+## Completed
+
+**Verify Cross-Cutting Elements on pages:** 
+- [ ] Verify Cross-Cutting Elements #23 
+  - [x] Verify Cross-Cutting Elements: Page Options/Social Media #11
+  - [x] Verify Cross-Cutting element: Footer https://github.com/NCIOCPL/cgov-digital-platform/issues/1160
+  - [x] Verify Cross-Cutting element: Language Toggle https://github.com/NCIOCPL/cgov-digital-platform/issues/1392
+  - [ ] Verify Site Banner
+  - [ ] Verify Search
+  - [ ] Verify Main Menu
+  - [ ] Verify Back To Top
+
+**Verify common UI elements on content type pages:** 
+- [ ] Test Case: Verify Browser Title #13
+- [x] Test Case: Verify Posted Date #14
+- [x] Test Case: Verify Reviewed Date #15
+- [x] Test Case: Verify Updated Date #16 
+- [ ] Test Case: Verify Lead Image #17 
+- [ ] Test Case: Verify Syndicate #18 
+- [x] Test Case: Verify Public Use #19
+- [x] Test Case: Verify Intro Text #20
+- [ ] Test Case: Verify Citations #21
+- [x] Test Case: Verify Related Resources https://github.com/NCIOCPL/cgov-digital-platform/issues/865
+- [ ] Test Case: Verify Recommended Content #22
+
+
+
