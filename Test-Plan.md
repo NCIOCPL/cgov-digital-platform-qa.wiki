@@ -18,6 +18,24 @@
     * Home/landing page primary and secondary feature cards
     * Inline feature cards
     * If no card title exists, the browser title should appear
+* Meta-description
+* List description
+    * If empty, display meta-description
+* Feature Card description
+    * If empty, nothing displays
+* Dates:
+    * Blog post date display
+    * Press Releases date display
+    * PDQ CIS and DIS date display
+* Pagers:
+    * Blog Post (Previous/Next Post)
+    * Blog Series (Older/Newer Posts)
+    * Press Release Pager (only appears when there are more than 20 press releases) 
+* Recommended Content
+* Home/Landing Pages
+
+
+
 
 
 
