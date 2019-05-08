@@ -11,4 +11,4 @@ This Page will be used for QA team status, risk/issues and action items
 - [X] Create Folder in Source Code repository to add QA project files 
 
 ### Action Items - To do
-- [ ] Create test cases in wiki
+- [ ] move test cases from issues to wiki
