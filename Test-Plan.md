@@ -33,14 +33,16 @@
     * Press Release Pager (only appears when there are more than 20 press releases) 
 * Recommended Content
 * Home/Landing Pages
+    * Desktop and Tablet Hero Banners
+    * Primary Feature Card Row
+    * Secondary Feature Card Row
+    * Guide Card Row
+    * List Row
+    * Multimedia Row
 
-
-
-
-
-
-
-
+* Low Priority: 
+    * Pretty URL 
+    * Back to top 
 ***
 
 
