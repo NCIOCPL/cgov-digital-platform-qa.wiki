@@ -48,36 +48,11 @@
 ## Completed
 
 - [x] Intro Text - https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/20
-- [x] Related Resources
+- [x] Related Resources - https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/29
 - [x] Footer - https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/28
 - [x] Language toggle - https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/27
 - [x] Page Options - https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/44
 - [x] Public Use Text - https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19
 - [x] Simple Dates (Article, Biography and Cancer Center) - https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42
-
-
-**Verify Cross-Cutting Elements on pages:** 
-- [ ] Verify Cross-Cutting Elements #23 
-  - [x] Verify Cross-Cutting Elements: Page Options/Social Media #11
-  - [x] Verify Cross-Cutting element: Footer https://github.com/NCIOCPL/cgov-digital-platform/issues/1160
-  - [x] Verify Cross-Cutting element: Language Toggle https://github.com/NCIOCPL/cgov-digital-platform/issues/1392
-  - [ ] Verify Site Banner
-  - [ ] Verify Search
-  - [ ] Verify Main Menu
-  - [ ] Verify Back To Top
-
-**Verify common UI elements on content type pages:** 
-- [ ] Test Case: Verify Browser Title
-- [x] Test Case: Verify Posted Date #14
-- [x] Test Case: Verify Reviewed Date #15
-- [x] Test Case: Verify Updated Date #16 
-- [ ] Test Case: Verify Lead Image #17 
-- [ ] Test Case: Verify Syndicate #18 
-- [x] Test Case: Verify Public Use #19
-- [x] Test Case: Verify Intro Text #20
-- [ ] Test Case: Verify Citations #21
-- [x] Test Case: Verify Related Resources https://github.com/NCIOCPL/cgov-digital-platform/issues/865
-- [ ] Test Case: Verify Recommended Content #22
-
 
 
