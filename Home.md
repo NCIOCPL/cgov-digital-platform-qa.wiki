@@ -65,6 +65,8 @@ This Page will be used for Test Plan and test cases, QA team status, risk/issues
 - [X] Define new Project and add all issues
 - [X] Move Existing Manual/Automated Testscases from L: Drive 
 - [X] Create Folder in Source Code repository to add QA project files 
+- [X] Email send to Blair for investigating if PDQ Citations will be part of automation test cases
+
 
 ### Action Items - To do
 - [ ] move test cases from issues to wiki
