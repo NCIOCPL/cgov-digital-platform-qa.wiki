@@ -46,12 +46,11 @@
 
 ## Completed
 
-- [x] Intro Text - https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/20
-- [x] Related Resources - https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/29
-- [x] Footer - https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/28
-- [x] Language toggle - https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/27
-- [x] Page Options - https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/44
-- [x] Public Use Text - https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19
-- [x] Simple Dates (Article, Biography and Cancer Center) - https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42
-
+- [x] Intro Text [[#20|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/20]]
+- [x] Related Resources - [[#29|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/29]]
+- [x] Footer - [[#28|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/28]]
+- [x] Language toggle - [[#27|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/27]]
+- [x] Page Options - [[#44|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/44]]
+- [x] Public Use Text - [[#19|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19]]
+- [x] Simple Dates (Article, Biography and Cancer Center) - [[#42|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42]]
 
