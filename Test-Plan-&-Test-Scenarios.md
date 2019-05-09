@@ -11,16 +11,16 @@
     * Article
     * o	PDQ Cancer Info Summaries
 * Media links for related resources
-* Page Title
-* Browser Title
-* Card Title
+* Page Title -[[#12|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/12]]
+* Browser Title -[[#13|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/13]]
+* Card Title [[#36|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/36]]
     * Home/landing page primary and secondary feature cards
     * Inline feature cards
     * If no card title exists, the browser title should appear
-* Meta-description
-* List description
+* Meta-description - [[#37|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/37]]
+* List description - [[#38|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38]]
     * If empty, display meta-description
-* Feature Card description
+* Feature Card description - [[#39|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/39]]
     * If empty, nothing displays
 * Dates:
     * Blog post date display
@@ -30,7 +30,7 @@
     * Blog Post (Previous/Next Post)
     * Blog Series (Older/Newer Posts)
     * Press Release Pager (only appears when there are more than 20 press releases) 
-* Recommended Content
+* Recommended Content - [[#22|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/22]]
 * Home/Landing Pages
     * Desktop and Tablet Hero Banners
     * Primary Feature Card Row
@@ -40,8 +40,8 @@
     * Multimedia Row
 
 * Low Priority: 
-    * Pretty URL 
-    * Back to top 
+    * Pretty URL - [[#40|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/40]]
+    * Back to top - [[#51|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/51]]
 ***
 
 ## Completed
