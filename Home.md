@@ -47,7 +47,6 @@ This Page will be used for QA team status, risk/issues and action items
 * Low Priority: 
     * Pretty URL - [[#40|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/40]]
     * Back to top - [[#51|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/51]]
-***
 
 ## Completed
 
@@ -59,3 +58,4 @@ This Page will be used for QA team status, risk/issues and action items
 - [x] Public Use Text - [[#19|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19]]
 - [x] Simple Dates (Article, Biography and Cancer Center) - [[#42|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42]]
 
+***
