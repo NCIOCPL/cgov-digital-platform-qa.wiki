@@ -4,6 +4,7 @@
 * [Page Options](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#page-options)
 * [Updated Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#updated-date)
 * [Posted Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#posted-date)
+* [Reviewed Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#reviewed-date)
 ***
 
 ## Footer
@@ -159,5 +160,30 @@ Negative Tests:
 Negative Tests:
 1. Assert Reviewed date is not present for the URL having no Reviewed date
 
+
+***
+## Related Resources
+### Pre-requisites
+* Create YAML Content for all content type pages below
+* Import YAML Content to test environment 
+
+### Content Types Covered
+* [x] Article - /about-cancer/coping/feelings
+* [x] Press Release - /news-events/press-releases/2018/tmds-aml-risk-chemo
+* [x] Blog - /about-cancer/coping/feelings/relaxation/vitamin-d-supplement-cancer-prevention
+* [x] Cancer Center - /about-cancer/coping/feelings/relaxation/duke-university
+* [x] Bio - /about-cancer/coping/feelings/relaxation/loukissas-jen
+
+### Test scenarios:
+* [x] Assert Related Resources section exists on the page
+* [x]  Assert Related Resources internal links exists on the page
+* [x] Assert non-zero number of Related Resources internal links are present.
+* [x] Assert all Related Resources internal links have non-blank hrefs.
+* [x] Assert all Related Resources internal link hrefs contain no whitespace.  (i.e. no leading/trailing/embedded spaces, tabs, new lines.)
+* [x]  Assert all Related Resources external links have “Exit Disclaimer” styling 
+
+Negative Tests:
+* [x]  Assert no Related Resources section/links appear on the page
+ 
 
 ***
