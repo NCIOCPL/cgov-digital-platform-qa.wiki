@@ -2,7 +2,8 @@
 * [[Footer|https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#footer]]
 * [[public-use|https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#public-use]]
 * [[Page Options|https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#page-options]]
-* Updated Date
+* [Updated Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements/_edit#updated-date)
+* [Posted Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#posted-date)
 
 ## Footer
 ### Pre-requisites
