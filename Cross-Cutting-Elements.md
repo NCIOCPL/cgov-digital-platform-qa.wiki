@@ -144,4 +144,20 @@ Negative Tests:
 
 
 ***
+## Reviewed Date
+### Pre-requisites
+* Create YAML Content for all content type pages below
+* Import YAML Content to test environment 
 
+### Content Types Covered
+- [x] Article 
+
+### Test scenarios:
+1. Navigate to page URL for Article Page
+2. Assert Reviewed Date Label is presented on the page
+3. Assert Reviewed Date is presented on the page
+Negative Tests:
+1. Assert Reviewed date is not present for the URL having no Reviewed date
+
+
+***
