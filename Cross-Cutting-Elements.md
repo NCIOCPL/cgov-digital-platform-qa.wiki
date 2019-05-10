@@ -1,16 +1,16 @@
 
-* [Footer](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#footer)
-* [Public Use](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#public-use)
-* [Page Options](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#page-options)
-* [Updated Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#updated-date)
-* [Posted Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#posted-date)
-* [Reviewed Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#reviewed-date)
-* [Related Resources](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#related-resources)
-* [Language Toggle](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#language-toggle)
-* [Intro Text](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#intro-text)
+* [Footer Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#footer)
+* [Public Use Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#public-use)
+* [Page Options Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#page-options)
+* [Updated Date Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#updated-date)
+* [Posted Date Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#posted-date)
+* [Reviewed Date Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#reviewed-date)
+* [Related Resources Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#related-resources)
+* [Language Toggle Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#language-toggle)
+* [Intro Text Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#intro-text)
 ***
 
-## Footer
+## Footer Tests
 
 ### Content Types Covered:
 All
@@ -27,7 +27,7 @@ All
 
 ***
 
-## Public Use
+## Public Use Tests
 
 
 ### Content Types Covered
@@ -48,7 +48,7 @@ Negative Tests:
 
 ***
 
-## Page Options
+## Page Options Tests
 
 ### Content Types Covered for Page Options:
 All
@@ -102,7 +102,7 @@ Blog Series, CTHP pages, Home and Landing Pages, Mini Landing Pages, Infographic
 * Verify that the Pinterest button is displayed at default breakpoint.
 
 ***
-## Updated Date
+## Updated Date Tests
 
 ### Content Types Covered
 - [x] Article
@@ -119,7 +119,7 @@ Negative Tests:
 1 Assert Updated date is not present for the URL having no Updated date
 
 ***
-## Posted Date
+## Posted Date Tests
 
 ### Content Types Covered
 - [x] Article
@@ -135,7 +135,7 @@ Negative Tests:
 
 
 ***
-## Reviewed Date
+## Reviewed Date Tests
 
 ### Content Types Covered
 - [x] Article 
@@ -149,7 +149,7 @@ Negative Tests:
 
 
 ***
-## Related Resources
+## Related Resources Tests
 ### Content Types Covered
 * [x] Article - /about-cancer/coping/feelings
 * [x] Press Release - /news-events/press-releases/2018/tmds-aml-risk-chemo
@@ -170,7 +170,7 @@ Negative Tests:
  
 
 ***
-## Language Toggle
+## Language Toggle Tests
 
 ### Content Types Covered:
 All
@@ -183,7 +183,7 @@ All
 
 
 ***
-## Intro Text
+## Intro Text Tests
 ### Content Types Covered
 - [x] Article 
 - [x] Blog  
