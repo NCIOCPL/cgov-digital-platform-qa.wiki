@@ -149,8 +149,6 @@ Negative Tests:
 
 ***
 ## Related Resources
-
-
 ### Content Types Covered
 * [x] Article - /about-cancer/coping/feelings
 * [x] Press Release - /news-events/press-releases/2018/tmds-aml-risk-chemo
@@ -182,4 +180,19 @@ All
 3. Verify Language Toggle is present as 'English' on Espanol pages
 4. Verify that Language Toggle is not present for pages having no translation pages.
 
- 
+
+***
+## Intro Text
+### Content Types Covered
+- [x] Article 
+- [x] Blog  
+
+### Test scenarios:
+1. Navigate to page URL for each content type
+2. Assert Intro text is presented
+
+Negative Tests:
+1. Navigate to other content type pages and verify Intro text is not present (URL's with other pages)
+
+
+***
