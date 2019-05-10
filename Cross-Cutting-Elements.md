@@ -26,8 +26,7 @@ All
 - [x] Press Release Esp - /espanol/noticias/comunicados-de-prensa/2018/oropharyngeal-hpv-cisplatin
 - [x] Blog - about-cancer/coping/feelings/relaxation/hpv-vaccine-presidents-cancer-panel-improving-uptake
 
-
-## Test scenarios:
+### Test scenarios:
 Navigate to page URL for each content type:
 - Assert Public Use Text is presented on the page.
 - Verify that Public Use text is correctly displayed (English and Spanish pages)
@@ -90,10 +89,8 @@ Blog Series, CTHP pages, Home and Landing Pages, Mini Landing Pages, Infographic
 * Verify that the Facebook button is displayed at default breakpoint.
 
 ### Test for Twitter Button:
-
 * Verify that the Twitter button is displayed at default breakpoint.
 
 ### Test for Pinterest Button:
-
 * Verify that the Pinterest button is displayed at default breakpoint.
 
