@@ -63,14 +63,14 @@ Article, Biography,Blog Posts, Cancer Research List Page, Cancer Center, Event, 
 
 ### Tests for Font Resizer: (Mobile)
 
--Verify that the font Resizer is NOT displayed when they are NOT expected to display at Mobile breakpoint for the same set of pages that display Fontresizer at Desktop breakpoint.
+* Verify that the font Resizer is NOT displayed when they are NOT expected to display at Mobile breakpoint for the same set of pages that display Fontresizer at Desktop breakpoint.
 
 ### Content Types Covered for verifying Font Resizer is NOT Present:
 Blog Series, CTHP pages, Home and Landing Pages, Mini Landing Pages, Infographic, Video
 
 ### Tests for Font Resizer NOT Present: 
 
--Verify that the font Resizer is NOT displayed when they are NOT expected to display on the above Content Types at default breakpoint.
+* Verify that the font Resizer is NOT displayed when they are NOT expected to display on the above Content Types at default breakpoint.
 
 ### Tests for Print Button: (Desktop)
 
@@ -86,7 +86,7 @@ Blog Series, CTHP pages, Home and Landing Pages, Mini Landing Pages, Infographic
 ### Test for Email Button:
 * Verify that the E-mail button is displayed at default breakpoint.
 
-###Test for Facebook button:
+### Test for Facebook button:
 * Verify that the Facebook button is displayed at default breakpoint.
 
 ### Test for Twitter Button:
