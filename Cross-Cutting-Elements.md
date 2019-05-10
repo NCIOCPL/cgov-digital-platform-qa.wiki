@@ -188,3 +188,17 @@ Negative Tests:
  
 
 ***
+## Language Toggle
+### Pre-requisites
+* pre-condition
+
+### Content Types Covered:
+All
+
+### Steps for Language Toggle:
+1. Verify Language Toggle is present 
+2. Verify Language Tog le is present as 'Espanol' on English pages
+3. Verify Language Toggle is present as 'English' on Espanol pages
+4. Verify that Language Toggle is not present for pages having no translation pages.
+
+ 
