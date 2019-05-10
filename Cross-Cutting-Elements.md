@@ -2,9 +2,10 @@
 * [Footer Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#footer)
 * [Public Use Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#public-use)
 * [Page Options Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#page-options)
-* [Updated Date Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#updated-date)
-* [Posted Date Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#posted-date)
-* [Reviewed Date Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#reviewed-date)
+* [Simple Date Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#page-options) 
+  * [Updated Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#updated-date)
+  * [Posted Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#posted-date)
+  * [Reviewed Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#reviewed-date)
 * [Related Resources Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#related-resources)
 * [Language Toggle Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#language-toggle)
 * [Intro Text Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#intro-text)
@@ -102,7 +103,8 @@ Blog Series, CTHP pages, Home and Landing Pages, Mini Landing Pages, Infographic
 * Verify that the Pinterest button is displayed at default breakpoint.
 
 ***
-## Updated Date Tests
+## Simple Date Tests
+### Updated Date
 
 ### Content Types Covered
 - [x] Article
@@ -119,7 +121,7 @@ Negative Tests:
 1 Assert Updated date is not present for the URL having no Updated date
 
 ***
-## Posted Date Tests
+### Posted Date
 
 ### Content Types Covered
 - [x] Article
@@ -135,7 +137,7 @@ Negative Tests:
 
 
 ***
-## Reviewed Date Tests
+### Reviewed Date
 
 ### Content Types Covered
 - [x] Article 
