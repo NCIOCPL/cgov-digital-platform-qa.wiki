@@ -4,5 +4,4 @@ This page will contain the coverage of all of the automation tests.
 
 * [[Footer|https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#footer]]
 * [[public-use|https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#public-use]]
-
 * [[Page Options|https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#page-options]]
