@@ -9,8 +9,6 @@
 ***
 
 ## Footer
-### Pre-requisites
-Test content pages are created
 
 ### Content Types Covered:
 All
@@ -28,9 +26,7 @@ All
 ***
 
 ## Public Use
-### Pre-requisites
-* Create YAML Content for all content type pages below
-* Import YAML Content to test environment 
+
 
 ### Content Types Covered
 - [x] Article 
@@ -51,9 +47,6 @@ Negative Tests:
 ***
 
 ## Page Options
-
-### Pre-requisites
-Test content pages are created
 
 ### Content Types Covered for Page Options:
 All
@@ -108,9 +101,6 @@ Blog Series, CTHP pages, Home and Landing Pages, Mini Landing Pages, Infographic
 
 ***
 ## Updated Date
-### Pre-requisites
-* Create YAML Content for all content type pages below
-* Import YAML Content to test environment 
 
 ### Content Types Covered
 - [x] Article
@@ -128,9 +118,6 @@ Negative Tests:
 
 ***
 ## Posted Date
-### Pre-requisites
-* Create YAML Content for all content type pages below
-* Import YAML Content to test environment 
 
 ### Content Types Covered
 - [x] Article
@@ -147,9 +134,6 @@ Negative Tests:
 
 ***
 ## Reviewed Date
-### Pre-requisites
-* Create YAML Content for all content type pages below
-* Import YAML Content to test environment 
 
 ### Content Types Covered
 - [x] Article 
@@ -164,9 +148,7 @@ Negative Tests:
 
 ***
 ## Related Resources
-### Pre-requisites
-* Create YAML Content for all content type pages below
-* Import YAML Content to test environment 
+
 
 ### Content Types Covered
 * [x] Article - /about-cancer/coping/feelings
@@ -189,8 +171,6 @@ Negative Tests:
 
 ***
 ## Language Toggle
-### Pre-requisites
-* pre-condition
 
 ### Content Types Covered:
 All
