@@ -2,7 +2,7 @@
 * [Footer Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#footer)
 * [Public Use Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#public-use)
 * [Page Options Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#page-options)
-* [Simple Date Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#page-options) 
+* [Simple Date Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#simple-date-tests ) 
   * [Updated Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#updated-date)
   * [Posted Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#posted-date)
   * [Reviewed Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#reviewed-date)
