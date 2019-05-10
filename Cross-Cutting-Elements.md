@@ -7,6 +7,7 @@
 * [Reviewed Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#reviewed-date)
 * [Related Resources](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#related-resources)
 * [Language Toggle](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#language-toggle)
+* [Intro Text](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#intro-text)
 ***
 
 ## Footer
@@ -14,7 +15,7 @@
 ### Content Types Covered:
 All
 
-### Steps for Footer for both English and Spanish pages:
+### Test scenarios for Footer for both English and Spanish pages:
 - Verify Footer exists on the page.
 - Verify that Footer Header is correctly displayed for English and Spanish pages
 - For each content type, does the footer appear exactly once?
@@ -52,7 +53,7 @@ Negative Tests:
 ### Content Types Covered for Page Options:
 All
 
-### Test Steps for Page Options Control: 
+### Test scenarios for Page Options Control: 
 * Verify if the Page Options Control are displayed on pages where they are expected.
 
 ### Content Types Covered for verifying Font Resizer Present:
@@ -174,7 +175,7 @@ Negative Tests:
 ### Content Types Covered:
 All
 
-### Steps for Language Toggle:
+### Test scenarios for Language Toggle:
 1. Verify Language Toggle is present 
 2. Verify Language Tog le is present as 'Espanol' on English pages
 3. Verify Language Toggle is present as 'English' on Espanol pages
