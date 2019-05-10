@@ -37,3 +37,62 @@ Navigate to page URL for each content type:
 
 Negative Tests:
 - Verify Public Use Text and Link doesn't appear (URL's with other pages)
+
+##Page Options
+
+### Pre-requisites
+Test content pages are created
+
+### Content Types Covered for Page Options:
+All
+
+### Test Steps for Page Options Control: 
+* Verify if the Page Options Control are displayed on pages where they are expected.
+
+### Content Types Covered for verifying Font Resizer Present:
+Article, Biography,Blog Posts, Cancer Research List Page, Cancer Center, Event, Press Release,PDQ Cancer Info Summary, PDQ Drug Info Summary.
+
+###Tests for Font Resizer: (Desktop)
+
+* Verify if the Font Resizer icon is displayed where it is expected to display at desktop breakpoint.
+
+###Tests for Font Resizer: (Tablet)
+
+* Verify that the font Resizer is NOT displayed when they are NOT expected to display at Tablet breakpoint for the same set of pages that display Fontresizer at Desktop breakpoint.
+
+###Tests for Font Resizer: (Mobile)
+
+-Verify that the font Resizer is NOT displayed when they are NOT expected to display at Mobile breakpoint for the same set of pages that display Fontresizer at Desktop breakpoint.
+
+###Content Types Covered for verifying Font Resizer is NOT Present:
+Blog Series, CTHP pages, Home and Landing Pages, Mini Landing Pages, Infographic, Video
+
+###Tests for Font Resizer NOT Present: 
+
+-Verify that the font Resizer is NOT displayed when they are NOT expected to display on the above Content Types at default breakpoint.
+
+###Tests for Print Button: (Desktop)
+
+* Verify if the Print Button is displayed where it is expected to display at desktop breakpoint.
+* Tests for Print Button: (Tablet)
+
+* Verify that the Print Button is NOT displayed when they are NOT expected to display at Tablet breakpoint for the same set of pages that display Print Button at Desktop breakpoint.
+
+###Tests for Print Button: (Mobile)
+
+* Verify that the Print Button is NOT displayed when they are NOT expected to display at Mobile breakpoint for the same set of pages that display Print Button at Desktop breakpoint.
+
+###Test for Email Button:
+* Verify that the E-mail button is displayed at default breakpoint.
+
+###Test for Facebook button:
+* Verify that the Facebook button is displayed at default breakpoint.
+
+###Test for Twitter Button:
+
+* Verify that the Twitter button is displayed at default breakpoint.
+
+###Test for Pinterest Button:
+
+* Verify that the Pinterest button is displayed at default breakpoint.
+
