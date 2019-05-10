@@ -1,9 +1,10 @@
 
-* [[Footer|https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#footer]]
-* [[public-use|https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#public-use]]
-* [[Page Options|https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#page-options]]
+* [Footer](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#footer)
+* [Public Use](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#public-use)
+* [Page Options](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#page-options)
 * [Updated Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#updated-date)
 * [Posted Date](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#posted-date)
+***
 
 ## Footer
 ### Pre-requisites
@@ -124,7 +125,7 @@ Negative Tests:
 1 Assert Updated date is not present for the URL having no Updated date
 
 ***
-# Posted Date
+## Posted Date
 ### Pre-requisites
 * Create YAML Content for all content type pages below
 * Import YAML Content to test environment 
