@@ -15,16 +15,17 @@ All
 - Does the rendered text contain any instances of the literal "<a"?  (The expected answer is no, otherwise, the footer may have been rendered incorrectly.)
 - There was a mention of specific elements which render differently at specific breakpoints. There should be a test for those elements (and *only* those elements) at each breakpoint.
 
+***
+
 ## Public Use
 ### Pre-requisites
 * Create YAML Content for all content type pages below
 * Import YAML Content to test environment 
 
 ### Content Types Covered
-- [x] Article - /about-cancer/coping/feelings/relaxation/stress-fact-sheet
-- [x] Press Release - /news-events/press-releases/2018/oropharyngeal-hpv-cisplatin
-- [x] Press Release Esp - /espanol/noticias/comunicados-de-prensa/2018/oropharyngeal-hpv-cisplatin
-- [x] Blog - about-cancer/coping/feelings/relaxation/hpv-vaccine-presidents-cancer-panel-improving-uptake
+- [x] Article 
+- [x] Press Release
+- [x] Blog 
 
 ### Test scenarios:
 Navigate to page URL for each content type:
@@ -36,7 +37,6 @@ Navigate to page URL for each content type:
 
 Negative Tests:
 - Verify Public Use Text and Link doesn't appear (URL's with other pages)
-
 
 ***
 
@@ -96,7 +96,6 @@ Blog Series, CTHP pages, Home and Landing Pages, Mini Landing Pages, Infographic
 ### Test for Pinterest Button:
 * Verify that the Pinterest button is displayed at default breakpoint.
 
-
 ***
 ## Updated Date
 ### Pre-requisites
@@ -104,10 +103,10 @@ Blog Series, CTHP pages, Home and Landing Pages, Mini Landing Pages, Infographic
 * Import YAML Content to test environment 
 
 ### Content Types Covered
-- [x] Article - http://ncigovcdstg.prod.acquia-sites.com/about-cancer/coping/feelings
-- [x] Press Release -  http://www.devbox/news-events/press-releases/2018/tmds-aml-risk-chemo
-- [x] Cancer Center - http://ncigovcdstg.prod.acquia-sites.com/about-cancer/coping/feelings/relaxation/dfharvard
-- [x] Biography - http://ncigovcdstg.prod.acquia-sites.com/about-cancer/coping/feelings/relaxation/loukissas-jennifer
+- [x] Article
+- [x] Press Release 
+- [x] Cancer Center 
+- [x] Biography
 
 ### Test scenarios:
 1. Navigate to page URL for each Content Page
@@ -124,10 +123,9 @@ Negative Tests:
 * Import YAML Content to test environment 
 
 ### Content Types Covered
-- [x] Article - http://ncigovcdstg.prod.acquia-sites.com/about-cancer/coping/feelings/relaxation
-- [x] Blog - #872 - http://ncigovcdstg.prod.acquia-sites.com/news-events/press-releases/2019/deep-learning-cervical-cancer-screening
-
-- [x] Press Release - http://ncigovcdstg.prod.acquia-sites.com/about-cancer/coping/feelings/relaxation/hpv-vaccine-presidents-cancer-panel-improving-uptake
+- [x] Article
+- [x] Blog 
+- [x] Press Release
 
 ### Test scenarios:
 1. Navigate to page URL for each content type
@@ -136,4 +134,6 @@ Negative Tests:
 Negative Tests:
 1. Assert posted date is not present for the URL having no posted date
 
+
+***
 
