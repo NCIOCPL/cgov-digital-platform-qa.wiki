@@ -38,6 +38,8 @@ Negative Tests:
 - Verify Public Use Text and Link doesn't appear (URL's with other pages)
 
 
+***
+
 ## Page Options
 
 ### Pre-requisites
@@ -93,4 +95,45 @@ Blog Series, CTHP pages, Home and Landing Pages, Mini Landing Pages, Infographic
 
 ### Test for Pinterest Button:
 * Verify that the Pinterest button is displayed at default breakpoint.
+
+
+***
+## Updated Date
+### Pre-requisites
+* Create YAML Content for all content type pages below
+* Import YAML Content to test environment 
+
+### Content Types Covered
+- [x] Article - http://ncigovcdstg.prod.acquia-sites.com/about-cancer/coping/feelings
+- [x] Press Release -  http://www.devbox/news-events/press-releases/2018/tmds-aml-risk-chemo
+- [x] Cancer Center - http://ncigovcdstg.prod.acquia-sites.com/about-cancer/coping/feelings/relaxation/dfharvard
+- [x] Biography - http://ncigovcdstg.prod.acquia-sites.com/about-cancer/coping/feelings/relaxation/loukissas-jennifer
+
+### Test scenarios:
+1. Navigate to page URL for each Content Page
+2. Assert Updated Date Label is presented on the page
+3. Assert Updated Date is presented on the page
+
+Negative Tests:
+1 Assert Updated date is not present for the URL having no Updated date
+
+***
+# Posted Date
+### Pre-requisites
+* Create YAML Content for all content type pages below
+* Import YAML Content to test environment 
+
+### Content Types Covered
+- [x] Article - http://ncigovcdstg.prod.acquia-sites.com/about-cancer/coping/feelings/relaxation
+- [x] Blog - #872 - http://ncigovcdstg.prod.acquia-sites.com/news-events/press-releases/2019/deep-learning-cervical-cancer-screening
+
+- [x] Press Release - http://ncigovcdstg.prod.acquia-sites.com/about-cancer/coping/feelings/relaxation/hpv-vaccine-presidents-cancer-panel-improving-uptake
+
+### Test scenarios:
+1. Navigate to page URL for each content type
+2. Assert Posted Date Label is presented on the page (**not applicable for BLOG)
+3. Assert Posted Date is presented on the page
+Negative Tests:
+1. Assert posted date is not present for the URL having no posted date
+
 
