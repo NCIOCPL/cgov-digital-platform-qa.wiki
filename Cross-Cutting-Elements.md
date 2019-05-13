@@ -104,7 +104,7 @@ Blog Series, CTHP pages, Home and Landing Pages, Mini Landing Pages, Infographic
 
 ***
 ## Simple Date Tests
-### Updated Date
+## Updated Date
 
 ### Content Types Covered
 - [x] Article
