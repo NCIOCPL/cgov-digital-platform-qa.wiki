@@ -121,7 +121,7 @@ Negative Tests:
 1 Assert Updated date is not present for the URL having no Updated date
 
 ***
-### Posted Date
+## Posted Date
 
 ### Content Types Covered
 - [x] Article
@@ -137,7 +137,7 @@ Negative Tests:
 
 
 ***
-### Reviewed Date
+## Reviewed Date
 
 ### Content Types Covered
 - [x] Article 
