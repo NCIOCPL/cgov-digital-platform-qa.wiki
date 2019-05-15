@@ -1,5 +1,5 @@
 
-* [Footer Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#footer)
+* [Footer Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#footer-tests)
 * [Public Use Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#public-use)
 * [Page Options Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#page-options)
 * [Simple Date Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#simple-date-tests ) 
