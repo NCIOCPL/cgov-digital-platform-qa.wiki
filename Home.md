@@ -11,9 +11,9 @@ This Page will be used for Test Plan and test cases, QA team status, risk/issues
 * Left navigation - **George** [[#30|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30]]
 
 ## Tests In Queue:
-* Citations
-* Mega Menu
-* Breadcrumb
+* Citations [[#21|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/21]]
+* Mega Menu [[#48|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/48]]
+* Breadcrumb [[#50|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50]]
 * On This Page
     * Article
     * o	PDQ Cancer Info Summaries
