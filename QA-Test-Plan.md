@@ -40,6 +40,6 @@ Test# | Test Name | Contents Types | Owner
 [#27](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/27)  | Language   toggle |   |  
 [#44](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/44)  | Page   Options |   |  
 [#19](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19)  | Public   Use Text |   |  
-[#42](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42)  | Simple   Dates (Article, Biography and Cancer Center) - #42 |   |  
+[#42](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42)  | Simple   Dates | Article, Biography and Cancer Center  |  
 [#17](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17)  | Lead   Image |   |  
 
