@@ -34,12 +34,12 @@ Low Priority: |   |   |  
 ## Completed Tests:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
-[#20](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/20)  | Intro   Text #20 |   |  
-[#29](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/29)  | Related   Resources - #29 |   |  
-[#28](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/28)  | Footer   - #28 |   |  
-[#27](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/27)  | Language   toggle - #27 |   |  
-[#44](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/44)  | Page   Options - #44 |   |  
-[#19](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19)  | Public   Use Text - #19 |   |  
+[#20](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/20)  | Intro   Text |   |  
+[#29](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/29)  | Related   Resources |   |  
+[#28](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/28)  | Footer|   |  
+[#27](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/27)  | Language   toggle |   |  
+[#44](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/44)  | Page   Options |   |  
+[#19](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19)  | Public   Use Text |   |  
 [#42](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42)  | Simple   Dates (Article, Biography and Cancer Center) - #42 |   |  
-[#17](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17)  | Lead   Image #17 |   |  
+[#17](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17)  | Lead   Image |   |  
 
