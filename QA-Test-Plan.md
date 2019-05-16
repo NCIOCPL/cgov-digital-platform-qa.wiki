@@ -1,62 +1,45 @@
 # Test Plan
 
+
+
 ## In Progress tests:
-| Test# |     Test Name      |    Contents Covered  |  Owner |
-| --------------- | --------------- | -------------- | -------- |
-| [#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43)| PromotionalImage | | Supriya |
-| [#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73)| On this Page | | Supriya |
-| [#46](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46)| Search Engine Restriction | | Nadia |
-| [#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)| Left navigation | | George |
-
-
+Test# | Test Name | Contents Types | Owner
+-- | -- | -- | --
+[#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43) | PromotionalImage |   | Supriya
+[#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page |   | Supriya
+[#46](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46)  | Search Engine Restriction |   | Nadia
+[#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)  | Left navigation |   | George
 
 ## Tests In Queue:
-* Citations [[#21|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/21]]
-* Mega Menu [[#48|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/48]]
-* Breadcrumb [[#50|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50]]
-* On This Page
-    * Article
-    * o	PDQ Cancer Info Summaries
-* Media links for related resources
-* Page Title -[[#12|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/12]]
-* Browser Title -[[#13|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/13]]
-* Card Title [[#36|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/36]]
-    * Home/landing page primary and secondary feature cards
-    * Inline feature cards
-    * If no card title exists, the browser title should appear
-* Meta-description - [[#37|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/37]]
-* List description - [[#38|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38]]
-    * If empty, display meta-description
-* Feature Card description - [[#39|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/39]]
-    * If empty, nothing displays
-* Dates:
-    * Blog post date display
-    * Press Releases date display
-    * PDQ CIS and DIS date display
-* Pagers:
-    * Blog Post (Previous/Next Post)
-    * Blog Series (Older/Newer Posts)
-    * Press Release Pager (only appears when there are more than 20 press releases) 
-* Recommended Content - [[#22|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/22]]
-* Home/Landing Pages
-    * Desktop and Tablet Hero Banners
-    * Primary Feature Card Row
-    * Secondary Feature Card Row
-    * Guide Card Row
-    * List Row
-    * Multimedia Row
+Test# | Test Name | Contents Types | Owner
+-- | -- | -- | --
+[#21](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/21) | Citations |   |  
+[#48](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/48)  | Mega Menu |   |  
+[#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb |   |  
+NA| Media links for related resources |   |  
+[#12](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/12) | Page Title |   |  
+[#13](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/13)  | Browser Title |   |  
+[#36](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/36)  | Card Title | Home/landing page primary and secondary feature cards     Inline feature cards     If no card title exists, the browser title should appear |  
+[#37](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/37)  | Meta-description |   |  
+[#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  | List description (If empty, display meta-description) |   |  
+[#39](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/39)  | Feature Card description (If empty, nothing   displays) |   |  
+NA| Dates | Blog post date display     Press Releases date display     PDQ CIS and DIS date display |  
+NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Posts)     Press Release Pager (only appears when there are more than 20 press   releases) |  
+[#22](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/22) | Recommended Content |   |  
+NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Card Row     Secondary Feature Card Row     Guide Card Row     List Row     Multimedia Row |  
+Low Priority: |   |   |  
+[#40](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/40)  | Pretty URL |   |  
+[#51](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/51)  | Back to top |   |  
 
-* Low Priority: 
-    * Pretty URL - [[#40|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/40]]
-    * Back to top - [[#51|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/51]]
+## Completed Tests:
+Test# | Test Name | Contents Types | Owner
+-- | -- | -- | --
+[#20](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/20)  | Intro   Text #20 |   |  
+[#29](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/29)  | Related   Resources - #29 |   |  
+[#28](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/28)  | Footer   - #28 |   |  
+[#27](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/27)  | Language   toggle - #27 |   |  
+[#44](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/44)  | Page   Options - #44 |   |  
+[#19](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19)  | Public   Use Text - #19 |   |  
+[#42](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42)  | Simple   Dates (Article, Biography and Cancer Center) - #42 |   |  
+[#17](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17)  | Lead   Image #17 |   |  
 
-## Completed
-
-- [x] Intro Text [[#20|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/20]]
-- [x] Related Resources - [[#29|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/29]]
-- [x] Footer - [[#28|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/28]]
-- [x] Language toggle - [[#27|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/27]]
-- [x] Page Options - [[#44|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/44]]
-- [x] Public Use Text - [[#19|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19]]
-- [x] Simple Dates (Article, Biography and Cancer Center) - [[#42|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42]]
-- [x] Lead Image [[#17|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17]]
