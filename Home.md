@@ -8,6 +8,10 @@
 ***
 
 ## QA Team Action Items
+
+
+### Action Items - To do
+- [ ] - Complete Test Plan
 ### Action Items - Completed
 - [X] Create all Test cases/YAML content requests issues in QA Github 
 - [X] Define new Project and add all issues
@@ -16,8 +20,6 @@
 - [X] Email send to Blair for investigating if PDQ Citations will be part of automation test cases
 - [X] move test cases from issues to wiki
 
-### Action Items - To do
-- [] - Complete Test Plan
 
 
 
