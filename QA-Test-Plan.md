@@ -1,17 +1,14 @@
 # Test Plan
-| Test# |     Test Name      |    Content  |  Owner |
-| --------------- | --------------- | -------------- | -------- |
-| | | | 
-
-
 
 ## In Progress tests:
+| Test# |     Test Name      |    Content  |  Owner |
+| --------------- | --------------- | -------------- | -------- |
+| [#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43)| PromotionalImage | All | Supriya |
+| [#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73)| On this Page | All | Supriya |
+| [#46](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46)| Search Engine Restriction | All | Nadia |
+| [#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)| Left navigation | All | Georgfe |
 
-* PromotionalImage - **Supriya**[[#43|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43]]
-* On this Page - **Supriya**[[#73|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73]]
 
-* Search Engine Restriction - **Nadia**  [[#46|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46]]
-* Left navigation - **George** [[#30|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30]]
 
 ## Tests In Queue:
 * Citations [[#21|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/21]]
