@@ -1,4 +1,3 @@
-This Page will be used for Test Plan and test cases, QA team status, risk/issues and action items
 
 # Test Plan
 
