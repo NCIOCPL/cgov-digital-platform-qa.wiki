@@ -6,7 +6,7 @@ This Page will be used for Test Plan and test cases, QA team status, risk/issues
 
 ## In Progress tests:
 
-* Lead Image / PromotionalImage - **Supriya** [[#17|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17]], [[#43|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43]]
+* PromotionalImage - [[#43|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43]]
 * Search Engine Restriction - **Nadia**  [[#46|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46]]
 * Left navigation - **George** [[#30|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30]]
 
@@ -59,6 +59,7 @@ This Page will be used for Test Plan and test cases, QA team status, risk/issues
 - [x] Page Options - [[#44|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/44]]
 - [x] Public Use Text - [[#19|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19]]
 - [x] Simple Dates (Article, Biography and Cancer Center) - [[#42|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42]]
+- [x] Lead Image [[#17|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17]]
 
 ***
 
