@@ -3,8 +3,8 @@
 
 ## In Progress tests:
 
-* PromotionalImage - [[#43|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43]]
-* On this Page - [[#43|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43]]
+* PromotionalImage - **Supriya**[[#43|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43]]
+* On this Page - **Supriya**[[#73|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73]]
 
 * Search Engine Restriction - **Nadia**  [[#46|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46]]
 * Left navigation - **George** [[#30|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30]]
