@@ -17,7 +17,7 @@
 - [X] move test cases from issues to wiki
 
 ### Action Items - To do
-- [ ] - Complete Test Plan
+- [] - Complete Test Plan
 
 
 
