@@ -34,7 +34,7 @@ NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Ca
 ## Completed Tests:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
-[#20](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/20)  | Intro   Text |   |  
+[#20](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/20)  | Intro   Text | Blog, Article  |  
 [#29](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/29)  | Related   Resources |   |  
 [#28](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/28)  | Footer|   |  
 [#27](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/27)  | Language   toggle |   |  
