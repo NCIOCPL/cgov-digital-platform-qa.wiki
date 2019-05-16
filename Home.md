@@ -1,5 +1,6 @@
 ## Table Of Contents:
 * [Test Plan](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/QA-Test-Plan)
+* [Questions](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Questions)
 
 
 
