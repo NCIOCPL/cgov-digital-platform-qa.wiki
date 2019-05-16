@@ -7,6 +7,8 @@ This Page will be used for Test Plan and test cases, QA team status, risk/issues
 ## In Progress tests:
 
 * PromotionalImage - [[#43|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43]]
+* On this Page - [[#43|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43]]
+
 * Search Engine Restriction - **Nadia**  [[#46|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46]]
 * Left navigation - **George** [[#30|https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30]]
 
