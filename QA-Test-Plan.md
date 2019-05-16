@@ -11,8 +11,8 @@ Test# | Test Name | Contents Types | Owner
 [#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)  | Left navigation | All pages that have site section  | George
 
 ## Tests In Queue:
-Test# | Test Name | Contents Types | Owner
--- | -- | -- | --
+Test# | Test Name | Contents Types | 
+-- | -- | -- |
 [#21](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/21) | Citations |   |  
 [#48](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/48)  | Mega Menu |   |  
 [#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb |   |  
@@ -32,14 +32,14 @@ NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Ca
 [#51](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/51)  | Back to top |   |  
 
 ## Completed Tests:
-Test# | Test Name | Contents Types | Owner
--- | -- | -- | --
+Test# | Test Name | Contents Types
+-- | -- | -- 
 [#20](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/20)  | Intro   Text | Blog, Article  |  
-[#29](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/29)  | Related   Resources |   |  
-[#28](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/28)  | Footer|   |  
-[#27](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/27)  | Language   toggle |   |  
-[#44](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/44)  | Page   Options |   |  
-[#19](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19)  | Public   Use Text |   |  
-[#42](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42)  | Simple   Dates | Article, Biography and Cancer Center  |  
-[#17](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17)  | Lead   Image |   |  
+[#29](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/29)  | Related   Resources |   
+[#28](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/28)  | Footer| 
+[#27](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/27)  | Language   toggle | 
+[#44](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/44)  | Page   Options | 
+[#19](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19)  | Public   Use Text | 
+[#42](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42)  | Simple   Dates | Article, Biography and Cancer Center |
+[#17](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17)  | Lead   Image |
 
