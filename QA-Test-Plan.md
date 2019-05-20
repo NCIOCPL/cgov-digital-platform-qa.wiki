@@ -41,5 +41,5 @@ Test# | Test Name | Contents Types
 [#44](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/44)  | Page   Options | Article, Biography, Blog, Cancer Research, Event, Press Release, CTHP, Home&Landing,  Mini Landing, PDQ Cancer Center, Cancer Research, Infographic, Video
 [#19](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19)  | Public   Use Text | 
 [#42](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42)  | Simple   Dates | Article, Biography and Cancer Center |
-[#17](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17)  | Lead   Image |
+[#17](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17)  | Lead   Image | Article, Press Release, PDQ Cancer, Infographic, PDQ Drug
 
