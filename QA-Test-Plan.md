@@ -6,7 +6,7 @@
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
 [#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43) | Promotional Image |   | Supriya
-[#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | Supriya
+[#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | George
 [#46](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46)  | Search Engine Restriction |   | Nadia
 [#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)  | Left navigation | All pages that have site section  | George
 
