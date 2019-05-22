@@ -41,5 +41,5 @@ Test# | Test Name | Contents Types
 [#19](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19)  | Public   Use Text | Article, Press Release, PDQ Cancer, Infographic, PDQ Drug
 [#42](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42)  | Simple   Dates | Article, Biography and Cancer Center |
 [#17](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17)  | Lead   Image | 
-[#46](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46)  | Search Engine Restriction |   | Nadia
+[#46](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46)  | Search Engine Restriction | Article, Blog Post..  | Nadia
 
