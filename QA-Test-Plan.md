@@ -42,5 +42,5 @@ Test# | Test Name | Contents Types
 [#42](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42)  | Simple   Dates | Article, Biography and Cancer Center |
 [#17](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17)  | Lead   Image | 
 [#46](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46)  | Search Engine Restriction | Article ,
-Press Release,Cancer Center,Biography, Event, Mini Landing Page, Home & Landing Page, Cancer Type Home Pages, Blog Landing Page (Blog Series), Blog Posts, Infographic,Cancer Reserach List  |
+Press Release,Cancer Center,Biography, Event, Mini Landing Page, Home & Landing Page, Cancer Type Home Pages, Blog Landing Page (Blog Series), Blog Posts, Infographic,Cancer Reserach List 
 
