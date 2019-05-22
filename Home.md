@@ -12,11 +12,12 @@
 
 ### Action Items - To do
 
-- [ ] - Create Issues for each NA item in test plan (George)
+
 - [ ] - Create issues for missing content for Promo Image tests (Supriya)
 
 ### Action Items - Completed
-
+- [X] - Create issues for missing content for Promo Image tests (Supriya)
+- [X] - Create Issues for each NA item in test plan (George)
 - [X] Create all Test cases/YAML content requests issues in QA Github 
 - [X] Define new Project and add all issues
 - [X] Move Existing Manual/Automated Testscases from L: Drive 
