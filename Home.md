@@ -13,7 +13,7 @@
 ### Action Items - To do
 
 
-- [ ] - Create issues for missing content for Promo Image tests (Supriya)
+- [ ] - 
 
 ### Action Items - Completed
 - [X] - Create issues for missing content for Promo Image tests (Supriya)
