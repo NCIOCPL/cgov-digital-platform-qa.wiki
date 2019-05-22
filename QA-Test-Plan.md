@@ -7,13 +7,12 @@ Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
 [#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43) | Promotional Image |   | Supriya
 [#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | George
-[#46](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46)  | Search Engine Restriction |   | Nadia
 [#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)  | Left navigation | All pages that have site section  | George
+[#21](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/21)  | Citations | Article, Press Release | Nadia
 
 ## Tests In Queue:
 Test# | Test Name | Contents Types | 
 -- | -- | -- |
-[#21](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/21) | Citations |   |  
 [#48](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/48)  | Mega Menu |   |  
 [#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb |   |  
 NA| Media links for related resources |   |  
@@ -42,4 +41,5 @@ Test# | Test Name | Contents Types
 [#19](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/19)  | Public   Use Text | Article, Press Release, PDQ Cancer, Infographic, PDQ Drug
 [#42](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42)  | Simple   Dates | Article, Biography and Cancer Center |
 [#17](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17)  | Lead   Image | 
+[#46](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46)  | Search Engine Restriction |   | Nadia
 
