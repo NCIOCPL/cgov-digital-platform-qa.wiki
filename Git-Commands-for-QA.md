@@ -1,3 +1,4 @@
+**[Recommended Reading](https://git-scm.com/docs)**
 
 **(Assuming the branch you’re developing against is already checked out….)**
 
