@@ -27,6 +27,11 @@ then:
 * `git init [project name]` - to create a repository from a local code base
 * `git clone` https://github.com/nciocpl/wcms-front-end.git - Create a new copy of a repository in the current directory
 
+## Working with files
+* `git add <filename>` - Put a new file into version control or stage an existing file.
+* `git rm <filename>` - Remove a file.
+* `git mv <oldname> <newname>` - Rename a file, or move it to a new location by including paths.
+
 ### Observe information
 * `git status` - List new or modified files not yet committed
 * `git diff` - Show the changes to files not yet staged
