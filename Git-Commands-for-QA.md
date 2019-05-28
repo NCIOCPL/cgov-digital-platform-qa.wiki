@@ -134,7 +134,7 @@ Or you as a fast way to do that, you can use these 3 steps: command in your term
 * `git push origin  :old_branch` -Delete the old branch    
 * `git push --set-upstream origin new_branch` -Push the new branch, set local branch to track the new remote
 
-Fatal Error case:
+** Fatal Error case:
 - when trying to `git pull`, got an error: "couldn't find remote ref refs/heads/related-resources-tests"
 Fix was: 
 - `git config --local --list`
