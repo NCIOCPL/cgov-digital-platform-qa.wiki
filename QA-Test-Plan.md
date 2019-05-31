@@ -9,6 +9,7 @@ Test# | Test Name | Contents Types | Owner
 [#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | George
 [#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)  | Left navigation | All pages that have site section  | George
 [#21](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/21)  | Citations | Article, Press Release | Nadia
+[#76](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/76)  | PDQ Citations |PDQ CIS | Nadia
 
 ## Tests In Queue:
 Test# | Test Name | Contents Types | 
