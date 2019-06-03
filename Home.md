@@ -40,7 +40,7 @@ Biography| Supriya | -- |
 HTML WYSIWYG | Supriya | -- | 
 Home/Landing  |TBD | -- | 
 Mini-Landing |TBD | -- |
-HTML WYSIWYG |TBD | -- |
+ 
 
 ## Issues
 
