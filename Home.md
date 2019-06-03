@@ -25,6 +25,20 @@
 - [X] Email send to Blair for investigating if PDQ Citations will be part of automation test cases
 - [X] move test cases from issues to wiki
 
+***
+## Manual Regression Testing
+Content Type | Assigned | Status
+-- | -- | -- |
+Article| George | -- | 
+HTML WYSIWYG | Supriya | -- | 
+Cancer Research List Page | Nadia | -- | 
+Blog Post| George | -- | 
+Blog Series| George | -- | 
+Press Release| Nadia | -- | 
+Cancer Center| Supriya | -- | 
+Biography| Supriya | -- | 
+Event| Nadia | -- | 
+ 
 
 ## Issues
 
