@@ -30,15 +30,17 @@
 Content Type | Assigned | Status
 -- | -- | -- |
 Article| George | -- | 
-HTML WYSIWYG | Supriya | -- | 
-Cancer Research List Page | Nadia | -- | 
 Blog Post| George | -- | 
 Blog Series| George | -- | 
+Cancer Research List Page | Nadia | -- | 
+Event| Nadia | -- | 
 Press Release| Nadia | -- | 
 Cancer Center| Supriya | -- | 
 Biography| Supriya | -- | 
-Event| Nadia | -- | 
- 
+HTML WYSIWYG | Supriya | -- | 
+Home/Landing  |TBD | -- | 
+Mini-Landing |TBD | -- |
+HTML WYSIWYG |TBD | -- |
 
 ## Issues
 
