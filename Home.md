@@ -30,7 +30,7 @@
 
 Issue # | Issue Description | Created By | Assigned | Status
 -- | -- | -- | -- | --
-Test| desc|s |s |s
+|  | | |
 
 
 
