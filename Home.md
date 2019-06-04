@@ -29,7 +29,7 @@
 ## Manual Regression Testing
 Content Type | Assigned | Status
 -- | -- | -- |
-Article| George | -- | 
+Article| George | In Progress | 
 Blog Post| George | -- | 
 Blog Series| George | -- | 
 Cancer Research List Page | Nadia | -- | 
