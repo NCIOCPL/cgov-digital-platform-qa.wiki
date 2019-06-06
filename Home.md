@@ -36,8 +36,8 @@ Blog Series| George | -- |
 Cancer Research List Page | Nadia | In Progress | 
 Event| Nadia | -- | 
 Press Release| Nadia | -- | 
-Cancer Center| Supriya | In Progress | 
-Biography| Supriya | -- | 
+Cancer Center| Supriya | Completed | 
+Biography| Supriya | In Progress | 
 HTML WYSIWYG | Supriya | -- | 
 Home/Landing  |TBD | -- | 
 Mini-Landing |TBD | -- |
