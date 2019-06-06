@@ -30,8 +30,8 @@
 ## Manual Regression Testing
 Content Type | Assigned | Status
 -- | -- | -- |
-Article| George | In Progress | 
-Blog Post| George | -- | 
+Article| George | Completed | 
+Blog Post| George | In Progress | 
 Blog Series| George | -- | 
 Cancer Research List Page | Nadia | In Progress | 
 Event| Nadia | -- | 
