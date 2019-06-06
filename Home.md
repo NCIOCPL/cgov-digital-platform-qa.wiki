@@ -13,7 +13,8 @@
 ### Action Items - To do
 
 
-- [ ] - 
+- [ ] - Content Migration testing on ODE 118 (Team Effort)
+- [ ] - Functional regression testing on Drupal Dev environment (Team Effort)
 
 ### Action Items - Completed
 - [X] - Create issues for missing content for Promo Image tests (Supriya)
