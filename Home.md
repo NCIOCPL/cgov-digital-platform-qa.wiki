@@ -33,7 +33,7 @@ Content Type | Assigned | Status
 Article| George | Completed | 
 Blog Post| George | In Progress | 
 Blog Series| George | -- | 
-Cancer Research List Page | Nadia | In Progress | 
+Cancer Research List Page | Nadia | Completed | 
 Event| Nadia | -- | 
 Press Release| Nadia | -- | 
 Cancer Center| Supriya | Completed | 
