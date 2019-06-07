@@ -34,7 +34,7 @@ Article| George | Completed |
 Blog Post| George | In Progress | 
 Blog Series| George | -- | 
 Cancer Research List Page | Nadia | Completed | 
-Event| Nadia | -- | 
+Event| Nadia | In Progress | 
 Press Release| Nadia | -- | 
 Cancer Center| Supriya | Completed | 
 Biography| Supriya | In Progress | 
