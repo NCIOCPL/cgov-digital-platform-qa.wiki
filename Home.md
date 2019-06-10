@@ -40,7 +40,7 @@ Cancer Center| Supriya | Completed |
 Biography| Supriya | In Progress | 
 HTML WYSIWYG | Supriya | -- | 
 Home/Landing  |TBD | -- | 
-Mini-Landing |TBD | -- |
+Mini-Landing |George | In Progress |
  
 
 ## Issues
