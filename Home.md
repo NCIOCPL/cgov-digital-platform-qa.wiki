@@ -45,9 +45,9 @@ Mini-Landing |George | In Progress |
 
 ## Issues
 
-Issue # | Issue Description | Created By | Assigned | Status
+Issue # | Issue Description | Created By | Date Created | Status
 -- | -- | -- | -- | --
-|  | | |
+#1961| Duplicate Blog content display while adding Featured Posts to Blog Series | George|6/11 | open
 
 
 
