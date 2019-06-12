@@ -37,8 +37,8 @@ Cancer Research List Page | Nadia | Completed |
 Event| Nadia | In Progress | 
 Press Release| Nadia | -- | 
 Cancer Center| Supriya | Completed | 
-Biography| Supriya | In Progress | 
-HTML WYSIWYG | Supriya | -- | 
+Biography| Supriya | Completed | 
+HTML WYSIWYG | Supriya | In Progress | 
 Home/Landing  |TBD | -- | 
 Mini-Landing |George | In Progress |
  
