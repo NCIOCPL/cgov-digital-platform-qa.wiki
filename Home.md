@@ -31,8 +31,8 @@
 Content Type | Assigned | Status
 -- | -- | -- |
 Article| George | Completed | 
-Blog Post| George | In Progress | 
-Blog Series| George | In Progress | 
+Blog Post| George | Completed | 
+Blog Series| George | Completed | 
 Cancer Research List Page | Nadia | Completed | 
 Event| Nadia | In Progress | 
 Press Release| Nadia | -- | 
