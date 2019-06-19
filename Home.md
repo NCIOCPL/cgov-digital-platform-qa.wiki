@@ -47,7 +47,7 @@ Mini-Landing |George | In Progress |
 
 Issue # | Issue Description | Created By | Date Created | Status
 -- | -- | -- | -- | --
-[#1961](https://github.com/NCIOCPL/cgov-digital-platform/issues/1961)| Duplicate Blog content display while adding Featured Posts to Blog Series | George|6/11 | open
+[#1961](https://github.com/NCIOCPL/cgov-digital-platform/issues/1961)| Duplicate Blog content display while adding Featured Posts to Blog Series | George|6/11 | Closed
 [#1971](https://github.com/NCIOCPL/cgov-digital-platform/issues/1971)| Event content Type: Date & Time Issues | Nadia|6/12 | open
 [#1972](https://github.com/NCIOCPL/cgov-digital-platform/issues/1972)| Event Content Type- If Start time and End Time is same , it displays both the time as same at the front end. | Nadia|6/12 | open
 
