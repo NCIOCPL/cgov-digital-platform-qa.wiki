@@ -35,7 +35,7 @@ Blog Post| George | Completed |
 Blog Series| George | Completed | 
 Cancer Research List Page | Nadia | Completed | 
 Event| Nadia | Completed | 
-Press Release| Nadia | In Progress | 
+Press Release| Nadia | completed | 
 Cancer Center| Supriya | Completed | 
 Biography| Supriya | Completed | 
 HTML WYSIWYG | Supriya | In Progress | 
