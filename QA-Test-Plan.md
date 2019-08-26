@@ -20,7 +20,7 @@ NA| Media links for related resources |   |  
 [#12](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/12) | Page Title |   |  
 [#13](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/13)  | Browser Title |   |  
 [#36](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/36)  | Card Title | Home/landing page primary and secondary feature cards     Inline feature cards     If no card title exists, the browser title should appear |  
-[#37](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/37)  | Meta-description |   |  
+[#37, #90](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/90)  | Meta-description | SEO metadata  |  
 [#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  | List description (If empty, display meta-description) |   |  
 [#39](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/39)  | Feature Card description (If empty, nothing   displays) |   |  
 NA| Dates | Blog post date display     Press Releases date display     PDQ CIS and DIS date display |  
