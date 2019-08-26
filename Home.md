@@ -13,8 +13,7 @@
 ### Action Items - To do
 
 
-- [ ] - Content Migration testing on ODE 118 (Team Effort)
-- [ ] - Functional regression testing on Drupal Dev environment (Team Effort)
+
 
 ### Action Items - Completed
 - [X] - Create issues for missing content for Promo Image tests (Supriya)
@@ -25,6 +24,8 @@
 - [X] Create Folder in Source Code repository to add QA project files 
 - [X] Email send to Blair for investigating if PDQ Citations will be part of automation test cases
 - [X] move test cases from issues to wiki
+- [X] - Content Migration testing on ODE 118 (Team Effort)
+- [X] - Functional regression testing on Drupal Dev environment (Team Effort)
 
 ***
 ## Manual Regression Testing
