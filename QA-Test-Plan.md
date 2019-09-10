@@ -10,6 +10,8 @@ Test# | Test Name | Contents Types | Owner
 [#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)  | Left navigation | All pages that have site section  | George
 [#21](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/21)  | Citations | Article, Press Release, Blog posts | Nadia
 [#76](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/76)  | PDQ Citations |PDQ CIS | Nadia
+[#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  | List Description |Home page,Landing pages,Mini Landing Pages, Cancer Research pages| Nadia
+
 
 ## Tests In Queue:
 Test# | Test Name | Contents Types | 
