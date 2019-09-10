@@ -12,6 +12,7 @@ Test# | Test Name | Contents Types | Owner
 [#76](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/76)  | PDQ Citations |PDQ CIS | Nadia
 [#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  | List Description |Home page,Landing pages,Mini Landing Pages, Cancer Research pages| Nadia
 [#90](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/90)  | SEO Metadata | Metadata tags |George
+[#39](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/39)  | Feature Card description |  George | 
 
 ## Tests In Queue:
 Test# | Test Name | Contents Types | 
@@ -21,10 +22,7 @@ Test# | Test Name | Contents Types |
 NA| Media links for related resources |   |  
 [#12](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/12) | Page Title |   |  
 [#13](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/13)  | Browser Title |   |  
-[#36](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/36)  | Card Title | Home/landing page primary and secondary feature cards     Inline feature cards     If no card title exists, the browser title should appear |  
-[#90](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/90)  | Meta-description | SEO metadata  |  
-[#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  | List description (If empty, display meta-description) |   |  
-[#39](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/39)  | Feature Card description (If empty, nothing   displays) |   |  
+[#36](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/36)  | Card Title | Home/landing page primary and secondary feature cards     Inline feature cards     If no card title exists, the browser title should appear |   
 NA| Dates | Blog post date display     Press Releases date display     PDQ CIS and DIS date display |  
 NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Posts)     Press Release Pager (only appears when there are more than 20 press   releases) |  
 [#22](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/22) | Recommended Content |   |  
