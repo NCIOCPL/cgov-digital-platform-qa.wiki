@@ -12,7 +12,7 @@ Test# | Test Name | Contents Types | Owner
 [#76](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/76)  | PDQ Citations |PDQ CIS | Nadia
 [#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  | List Description |Home page,Landing pages,Mini Landing Pages, Cancer Research pages| Nadia
 [#90](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/90)  | SEO Metadata | Metadata tags |George
-[#39](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/39)  | Feature Card description |  Used for feature cards, and compact lists | George
+[#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43)  | Feature Card description |  Used for feature cards | Supriya
 
 
 ## Tests In Queue:
