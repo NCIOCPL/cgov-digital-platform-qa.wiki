@@ -5,7 +5,6 @@
 ## In Progress tests:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
-[#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43) | Promotional Image |   | Supriya
 [#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | George
 [#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)  | Left navigation | All pages that have site section  | George
 [#21](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/21)  | Citations | Article, Press Release, Blog posts | Nadia
@@ -44,4 +43,9 @@ Test# | Test Name | Contents Types
 [#42](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42)  | Simple   Dates | Article, Biography and Cancer Center |
 [#17](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17)  | Lead   Image | 
 [#46](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46)  | Search Engine Restriction | All 
+
+## Not applicable tests:
+Test# | Test Name | Contents Types | Owner
+-- | -- | -- | --
+[#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43) | Promotional Image |   | Supriya....changed to 
 
