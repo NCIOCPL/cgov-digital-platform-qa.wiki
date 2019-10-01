@@ -9,9 +9,9 @@ Test# | Test Name | Contents Types | Owner
 [#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)  | Left navigation | All pages that have site section  | George
 [#21](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/21)  | Citations | Article, Press Release, Blog posts | Nadia
 [#76](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/76)  | PDQ Citations |PDQ CIS | Nadia
-[#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  | List Description |Home page,Landing pages,Mini Landing Pages, Cancer Research pages| Nadia
+[#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  |Managed List|Home page,Landing pages,Mini Landing Pages, Cancer Research pages| Nadia
 [#90](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/90)  | SEO Metadata | Metadata tags |George
-[#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43)  | Feature Card description |  Used for feature cards | Supriya
+[#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43)  | Feature Card |  Used for feature cards | Supriya
 
 
 ## Tests In Queue:
@@ -43,9 +43,4 @@ Test# | Test Name | Contents Types
 [#42](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/42)  | Simple   Dates | Article, Biography and Cancer Center |
 [#17](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17)  | Lead   Image | 
 [#46](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46)  | Search Engine Restriction | All 
-
-## Not applicable tests:
-Test# | Test Name | Contents Types | Owner
--- | -- | -- | --
-[#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43) | Promotional Image |   | Supriya....changed to 
 
