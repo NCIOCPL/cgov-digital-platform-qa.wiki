@@ -11,7 +11,7 @@ Test# | Test Name | Contents Types | Owner
 [#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  |Managed List|Home page,Landing pages,Mini Landing Pages, Cancer Research pages| Nadia
 [#90](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/90)  | SEO Metadata | Metadata tags |George
 [#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43)  | Feature Card |  Used for feature cards | Supriya
-[#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb |   |  
+[#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb | All pages except Home and Landing Pages  |  Supriya
 
 
 ## Tests In Queue:
