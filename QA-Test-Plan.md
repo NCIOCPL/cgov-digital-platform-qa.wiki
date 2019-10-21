@@ -11,17 +11,16 @@ Test# | Test Name | Contents Types | Owner
 [#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  |Managed List|Home page,Landing pages,Mini Landing Pages, Cancer Research pages| Nadia
 [#90](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/90)  | SEO Metadata | Metadata tags |George
 [#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43)  | Feature Card |  Used for feature cards | Supriya
+[#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb |   |  
 
 
 ## Tests In Queue:
 Test# | Test Name | Contents Types | 
 -- | -- | -- |
 [#48](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/48)  | Mega Menu |   |  
-[#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb |   |  
 NA| Media links for related resources |   |  
 [#12](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/12) | Page Title |   |  
 [#13](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/13)  | Browser Title |   |  
-[#36](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/36)  | Card Title | Home/landing page primary and secondary feature cards     Inline feature cards     If no card title exists, the browser title should appear |   
 NA| Dates | Blog post date display     Press Releases date display     PDQ CIS and DIS date display |  
 NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Posts)     Press Release Pager (only appears when there are more than 20 press   releases) |  
 [#22](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/22) | Recommended Content |   |  
