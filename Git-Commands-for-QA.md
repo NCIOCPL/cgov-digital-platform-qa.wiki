@@ -4,7 +4,7 @@
 
 1. Finish whatever you’re doing. (e.g. If  you’re working on a test case, get that working first.)
 2. Commit *and push* your current changes.
-3. `git pull upstream master`
+3. `git pull upstream <NAME OF YOUR BRANCH>`
 4. Resolve any merge conflicts with (VSCode is recommended).. accept changes that are applicable, stage changes, add message to commit
 5. `git push` -  click elipsis to select 'push to' origin 
 
