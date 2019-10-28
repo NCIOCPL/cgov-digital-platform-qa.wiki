@@ -20,6 +20,9 @@ then:
 #### Merge
 6. `git merge master` - to pull master to local branch
 
+OR
+git fetch upstream master && git rebase upstream/master
+
 
 ***
 
