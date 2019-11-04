@@ -30,7 +30,7 @@ NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Ca
 [#18](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/18) | Syndicate | Article |  
 [#47](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/47) | Site Banner | Site wide |
 
-## **Low Priority:** 
+## Low Priority:
 Test# | Test Name | Contents Types | 
 -- | -- | -- | 
 [#40](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/40)  | Pretty URL |   |  
