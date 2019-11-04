@@ -4,20 +4,19 @@
 ## Ready for Review:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
-
+[#12](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/12) | Page Title | All pages  |  Supriya
+[#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | George
+[#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)  | Left navigation | All pages that have site section  | George
+[#90](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/90)  | SEO Metadata | Metadata tags |George
+[#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43)  | Feature Card |  Used for feature cards | Supriya
+[#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb | All pages except Home and Landing Pages  |  Supriya
+[#51](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/51)  | Back to top |   | Kate
 
 ## In Progress tests:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
-[#12](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/12) | Page Title | All pages  |  Supriya
-[#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | George
-[#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)  | Left navigation | All pages that have site section  | George
 [#76](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/76)  | PDQ Citations |PDQ CIS | Nadia
 [#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  |Managed List|Home page,Landing pages,Mini Landing Pages | Nadia
-[#90](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/90)  | SEO Metadata | Metadata tags |George
-[#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43)  | Feature Card |  Used for feature cards | Supriya
-[#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb | All pages except Home and Landing Pages  |  Supriya
-
 
 ## Tests In Queue:
 Test# | Test Name | Contents Types | 
@@ -34,7 +33,7 @@ NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Ca
 
 **Low Priority:** |   |   |  
 [#40](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/40)  | Pretty URL |   |  
-[#51](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/51)  | Back to top |   |  
+ 
 
 ## Completed Tests:
 Test# | Test Name | Contents Types | Completed By
