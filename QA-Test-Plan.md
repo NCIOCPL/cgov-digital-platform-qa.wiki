@@ -26,6 +26,8 @@ NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Post
 [#22](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/22) | Recommended Content |   |  
 NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Card Row     Secondary Feature Card Row     Guide Card Row     List Row     Multimedia Row |  
 [#18](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/18) | Syndicate | Article |  
+[#47](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/47) | Site Banner | Site wide |
+
 **Low Priority:** |   |   |  
 [#40](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/40)  | Pretty URL |   |  
 [#51](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/51)  | Back to top |   |  
