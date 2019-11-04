@@ -44,3 +44,6 @@ Test# | Test Name | Contents Types | Completed By
 [#46](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46)  | Search Engine Restriction | All |Nadia |
 [#21](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/21)  | Citations | Article, Press Release, Blog posts | Nadia|
 
+
+#Test Data tickets
+[#32](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/32) |Add Test Data: Spanish Blog Post with Intro Text|
