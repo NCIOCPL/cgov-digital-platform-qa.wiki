@@ -5,6 +5,7 @@
 ## In Progress tests:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
+[#12](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/12) | Page Title | All pages  |  Supriya
 [#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | George
 [#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)  | Left navigation | All pages that have site section  | George
 [#76](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/76)  | PDQ Citations |PDQ CIS | Nadia
@@ -19,7 +20,6 @@ Test# | Test Name | Contents Types |
 -- | -- | -- |
 [#48](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/48)  | Mega Menu |   |  
 NA| Media links for related resources |   |  
-[#12](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/12) | Page Title |   |  
 [#13](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/13)  | Browser Title |   |  
 NA| Dates | Blog post date display     Press Releases date display     PDQ CIS and DIS date display |  
 NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Posts)     Press Release Pager (only appears when there are more than 20 press   releases) |  
