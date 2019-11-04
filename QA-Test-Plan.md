@@ -1,7 +1,7 @@
 # Test Plan
 
 
-## Ready for review:
+## Ready for Review:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
 
