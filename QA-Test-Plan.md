@@ -33,7 +33,6 @@ NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Ca
 ## **Low Priority:** 
 Test# | Test Name | Contents Types | 
 -- | -- | -- | 
-
 [#40](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/40)  | Pretty URL |   |  
  
 
