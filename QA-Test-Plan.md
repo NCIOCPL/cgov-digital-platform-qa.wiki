@@ -51,3 +51,4 @@ Test# | Test Name | Contents Types | Completed By
 
 [#32](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/32) |Add Test Data: Spanish Blog Post with Intro Text|
 [#52](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/52) | Expand test data for Language toggle |
+[#63](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/63) |Add tests for media links in Related Resources |
