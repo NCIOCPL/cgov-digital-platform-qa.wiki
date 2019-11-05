@@ -57,3 +57,4 @@ Test# | Test Name | Contents Types |
 [#52](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/52) | Expand test data for Language toggle |
 [#63](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/63) |Add tests for media links in Related Resources |
 [#68](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/68) | Content Request for testing the Exclude From Search Feature
+[#136](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/136) |Content Request for Syndicate |
