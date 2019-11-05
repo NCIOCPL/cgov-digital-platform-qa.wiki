@@ -9,6 +9,7 @@ Test# | Test Name | Contents Types | Owner
 [#90](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/90)  | SEO Metadata | Metadata tags |George
 [#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43)  | Feature Card |  Used for feature cards | Supriya
 [#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb | All pages except Home and Landing Pages  |  Supriya
+[#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | George 
 
 ## In Progress tests:
 Test# | Test Name | Contents Types | Owner
@@ -32,7 +33,7 @@ NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Ca
 Test# | Test Name | Contents Types | 
 -- | -- | -- |
 [#40](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/40)  | Pretty URL |   | 
-[#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | George 
+
  
 
 ## Completed Tests:
