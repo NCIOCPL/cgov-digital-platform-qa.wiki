@@ -25,7 +25,7 @@ Test# | Test Name | Contents Types |
 [#63](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/63)| Media links for related resources |   |  
 NA| Dates | Blog post date display     Press Releases date display     PDQ CIS and DIS date display |  
 NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Posts)     Press Release Pager (only appears when there are more than 20 press   releases) |  
-[#22](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/22) | Recommended Content |   |  
+[#22](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/22) | Recommended Content | Blog #2019  |  
 NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Card Row     Secondary Feature Card Row     Guide Card Row     List Row     Multimedia Row |  
 [#18](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/18) | Syndicate | Article |  
 [#47](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/47) | Site Banner | Site wide |
