@@ -10,12 +10,13 @@ Test# | Test Name | Contents Types | Owner
 [#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43)  | Feature Card |  Used for feature cards | Supriya
 [#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb | All pages except Home and Landing Pages  |  Supriya
 [#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | George 
+[#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  |Managed List|Home page,Landing pages,Mini Landing Pages | Nadia
 
 ## In Progress tests:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
 [#76](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/76)  | PDQ Citations |PDQ CIS | Nadia
-[#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  |Managed List|Home page,Landing pages,Mini Landing Pages | Nadia
+
 
 ## Tests In Queue:
 Test# | Test Name | Contents Types | 
