@@ -16,12 +16,12 @@ Test# | Test Name | Contents Types | Owner
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
 [#76](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/76)  | PDQ Citations |PDQ CIS | Nadia
-
+[#48](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/48)  | Mega Menu |   |  Kate
 
 ## Tests In Queue:
 Test# | Test Name | Contents Types | 
 -- | -- | -- |
-[#48](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/48)  | Mega Menu |   |  
+
 [#63](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/63)| Media links for related resources |   |  
 NA| Dates | Blog post date display     Press Releases date display     PDQ CIS and DIS date display |  
 NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Posts)     Press Release Pager (only appears when there are more than 20 press   releases) |  
