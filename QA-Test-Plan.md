@@ -21,7 +21,6 @@ Test# | Test Name | Contents Types | Owner
 ## Tests In Queue:
 Test# | Test Name | Contents Types | 
 -- | -- | -- |
-
 [#63](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/63)| Media links for related resources |   |  
 NA| Dates | Blog post date display     Press Releases date display     PDQ CIS and DIS date display |  
 NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Posts)     Press Release Pager (only appears when there are more than 20 press   releases) |  
