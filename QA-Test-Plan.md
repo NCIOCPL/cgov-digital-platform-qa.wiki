@@ -4,7 +4,6 @@
 ## Ready for Review:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
-[#12](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/12) | Page Title | All pages  |  Supriya
 [#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)  | Left navigation | All pages that have site section  | Kate
 [#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43)  | Feature Card |  Used for feature cards | Supriya
 [#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb | All pages except Home and Landing Pages  |  Supriya
@@ -40,6 +39,7 @@ Test# | Test Name | Contents Types |
 ## Completed Tests:
 Test# | Test Name | Contents Types | Completed By
 -- | -- | -- | -- 
+[#12](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/12) | Page Title | All pages  |  Supriya
 [#20](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/20)  | Intro   Text | Blog, Article  |  |
 [#29](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/29)  | Related   Resources |  Article, Press Release, Blog, Cancer Center, Biography|George |
 [#28](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/28)  | Footer| Blog, Press Release, Article, Cancer Center, PDQ, Article|Supriya |
