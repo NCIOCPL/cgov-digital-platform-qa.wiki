@@ -9,11 +9,11 @@ Test# | Test Name | Contents Types | Owner
 [#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb | All pages except Home and Landing Pages  |  Supriya
 [#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  |Managed List|Home page,Landing pages,Mini Landing Pages | Nadia
 [#48](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/48)  | Mega Menu |  All Pages with Mega Menu |  Kate
+[#76](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/76)  | PDQ Citations |PDQ CIS | Nadia
 
 ## In Progress tests:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
-[#76](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/76)  | PDQ Citations |PDQ CIS | Nadia
 [#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | Kate 
 [#90](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/90)  | SEO Metadata | Metadata tags |Kate
 
