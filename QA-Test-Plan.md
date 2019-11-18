@@ -4,7 +4,6 @@
 ## Ready for Review:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
-[#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)  | Left navigation | All pages that have site section  | Kate
 [#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43)  | Feature Card |  Used for feature cards | Supriya
 [#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb | All pages except Home and Landing Pages  |  Supriya
 [#48](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/48)  | Mega Menu |  All Pages with Mega Menu |  Kate
@@ -50,6 +49,7 @@ Test# | Test Name | Contents Types | Completed By
 [#17](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/17)  | Lead   Image |All landing pages |Supriya |
 [#46](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/46)  | Search Engine Restriction | All |Nadia |
 [#21](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/21)  | Citations | Article, Press Release, Blog posts | Nadia|
+[#30](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/30)  | Left navigation | All pages that have site section  | Kate
 
 
 ## Test Data tickets:
