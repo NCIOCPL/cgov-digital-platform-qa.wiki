@@ -1,7 +1,7 @@
 
-* [Meta Data Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#meta-data-tests)
-* [OG Terms Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#og-title-tests)
-* [DC Terms Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#left-navigation-tests)
+* [Meta Data Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Meta-Data#meta-data-tests)
+* [OG Terms Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Meta-Data#og-terms-tests)
+* [DC Terms Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Meta-Data#dc-terms-tests)
 ***
 
 ## Meta Data Tests
