@@ -13,5 +13,5 @@ This page will contain the coverage of all of the automation tests.
 * [Related Resources Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#related-resources-tests)
 * [Language Toggle Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#language-toggle-tests)
 * [Intro Text Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#intro-text-tests)
-* [Left Navigation Tests](https://github.com/NCIOCPL/cgov-digital-platform/wiki/Cross-Cutting-Elements#left-navigation-tests)
+* [Left Navigation Tests]()
 ***
