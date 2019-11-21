@@ -17,4 +17,10 @@ This page will contain the coverage of all of the automation tests.
 ***
 
 ## [Meta Data](Meta-Data)
+***
+
+## [Fields](Fields)
+***
+
+## [Image](Image)
 
