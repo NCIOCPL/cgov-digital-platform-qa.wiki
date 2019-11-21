@@ -17,7 +17,9 @@ This page will contain the coverage of all of the automation tests.
 ***
 
 ## [Meta Data](Meta-Data)
-* [Meta Data Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#left-navigation-tests)
+* [Meta Data Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Meta-Data#meta-data-tests)
+* [OG Terms Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Meta-Data#og-terms-tests)
+* [DC Terms Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Meta-Data#dc-terms-tests)
 ***
 
 ## [Fields](Fields)
