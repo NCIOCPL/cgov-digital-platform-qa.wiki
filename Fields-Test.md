@@ -1,5 +1,5 @@
 
-* [Citations Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Meta-Data#meta-data-tests)
+* [Citations Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Fields-Test#citations-tests)
 * [Search Engine Restriction Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Meta-Data#og-terms-tests)
 ***
 
