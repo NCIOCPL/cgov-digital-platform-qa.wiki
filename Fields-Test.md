@@ -5,7 +5,7 @@
 
 ## Citation Tests
 
-# Content Types Covered
+#### Content Types Covered
 
 - [ ] [Article](https://github.com/NCIOCPL/cgov-digital-platform/issues/889)
 [](url)
@@ -13,7 +13,7 @@
 - [ ] [Blog](NCIOCPL/cgov-digital-platform#890)
 - [ ] PDQ  CIS - (will be tested in #76)
  
-# Test scenarios for Citations:
+#### Test scenarios for Citations:
 
 1. Navigate to page URL for each content type
 2. Verify that the Citation Section is present
@@ -24,7 +24,7 @@
 7. Verify that the PubMed link point to PubMed URL
 
 
-# Negative Tests for Citations:
+#### Negative Tests for Citations:
 
 1. Navigate to other content type pages (except Article, Press Release, Blog Posts) and verify Citation Section doesn't appear.
 2. Verify that Pub Med links does not appear in citations where it is not expected to appear.
