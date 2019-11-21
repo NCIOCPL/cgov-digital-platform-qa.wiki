@@ -209,15 +209,15 @@ All
 ### Test scenarios for Left Nav for both English and Spanish pages:
 ####Desktop Breakpoint
 
-Verify Left Navigation on Desktop breakpoint
-Verify left navigation Level 1 heading is active page
-Verify Level 1 heading can be expanded in to child level of items
-Verify Left Navigation heading label matches the expected page title (From data provider)
+1.Verify Left Navigation on Desktop breakpoint
+2.Verify left navigation Level 1 heading is active page
+3.Verify Level 1 heading can be expanded in to child level of items
+4.Verify Left Navigation heading label matches the expected page title (From data provider)
 
 ####Mobile/Tablet Breakpoint
-Verify Section Menu Nav appears ( left nav / tongue on mobile) on Mobile/Tablet breakpoint
-Verify mobile navigation Level 1 heading is active page
-Verify mobile navigation Level 1 heading can be expanded to child level of items
-Verify mobile navigation heading label matches the expected page title (From data provider)
+1.Verify Section Menu Nav appears ( left nav / tongue on mobile) on Mobile/Tablet breakpoint
+2.Verify mobile navigation Level 1 heading is active page
+3.Verify mobile navigation Level 1 heading can be expanded to child level of items
+4.Verify mobile navigation heading label matches the expected page title (From data provider)
 
 ***
