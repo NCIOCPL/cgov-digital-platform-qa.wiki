@@ -9,6 +9,7 @@
 * [Related Resources Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#related-resources-tests)
 * [Language Toggle Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#language-toggle-tests)
 * [Intro Text Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#intro-text-tests)
+* [Left Navigation Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#left-nav-tests)
 ***
 
 ## Footer Tests
@@ -197,5 +198,25 @@ All
 Negative Tests:
 1. Navigate to other content type pages and verify Intro text is not present (URL's with other pages)
 
+
+***
+
+## Left Navigation Tests
+
+### Content Types Covered:
+All
+
+### Test scenarios for Left Nav for both English and Spanish pages:
+####Desktop Breakpoint
+
+Verify Left Navigation on Desktop breakpoint
+Verify left navigation Level 1 heading is active page
+Verify Level 1 heading can be expanded in to child level of items
+Verify Left Navigation heading label matches the expected page title (From data provider)
+####Mobile/Tablet Breakpoint
+Verify Section Menu Nav appears ( left nav / tongue on mobile) on Mobile/Tablet breakpoint
+Verify mobile navigation Level 1 heading is active page
+Verify mobile navigation Level 1 heading can be expanded to child level of items
+Verify mobile navigation heading label matches the expected page title (From data provider)
 
 ***
