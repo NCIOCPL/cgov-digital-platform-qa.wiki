@@ -9,7 +9,7 @@
 * [Related Resources Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#related-resources-tests)
 * [Language Toggle Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#language-toggle-tests)
 * [Intro Text Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#intro-text-tests)
-* [Left Navigation Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#left-nav-tests)
+* [Left Navigation Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Cross-Cutting-Elements#left-navigation-tests)
 ***
 
 ## Footer Tests
@@ -200,7 +200,6 @@ Negative Tests:
 
 
 ***
-
 ## Left Navigation Tests
 
 ### Content Types Covered:
