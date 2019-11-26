@@ -25,8 +25,8 @@ This page will contain the coverage of all of the automation tests.
 
 ## [Fields](Fields)
 
-* [Citations Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Meta-Data#citations-tests)
-* [Search Engine Restriction Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Meta-Data#search-engine-restriction-tests)
+* [Citations Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Fields#citations-tests)
+* [Search Engine Restriction Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Fields#search-engine-restriction-tests)
 ***
 
 ## [Image](Image)
