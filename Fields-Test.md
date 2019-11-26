@@ -34,7 +34,7 @@
 
 ## Search Engine Restriction Tests
 
-## Content Types Covered:
+#### Content Types Covered:
 Article
 Press Release
 Cancer Center
