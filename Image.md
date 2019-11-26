@@ -63,7 +63,10 @@ Negative tests for Cancer center, Biography or any other content type having no 
 8. Verify the Image source url starts with "/"
 
 
-###Negative tests for PDQ Cancer Info Summary, PDQ Drug Info Summary and other content types having no Promotional image:
+### Negative tests:
+
+For PDQ Cancer Info Summary, PDQ Drug Info Summary and other content types having no Promotional image:
+
 1. Assert Promotional Image is displayed on a feature card if lead image is not present. (URL with no lead image)
 2. Assert that the correct crop of Lead Image is displayed on a feature card if Promotional image is not present.
 3. Assert image ALT text is NOT visible if no ALT text is present (Url with Image/No ALT text)
