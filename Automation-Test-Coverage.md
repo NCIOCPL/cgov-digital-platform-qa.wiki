@@ -36,3 +36,7 @@ This page will contain the coverage of all of the automation tests.
 * [Lead Image Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Image#feature-card-tests)
 
 ***
+
+## [CTS](CTS)
+
+* [Basic CTS Tests](Basic-CTS)
