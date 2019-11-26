@@ -1,6 +1,6 @@
 
 * [Citations Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Fields-Test#citation-tests)
-* [Search Engine Restriction Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wikiFields-Test#search-engine-restriction-tests)
+* [Search Engine Restriction Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Fields-Test#search-engine-restriction-tests)
 ***
 
 ## Citation Tests
@@ -31,3 +31,25 @@
 
 
 ***
+
+## Search Engine Restriction Tests
+
+## Content Types Covered:
+Article
+Press Release
+Cancer Center
+Biography
+Event
+Mini Landing Page
+Home & Landing Page
+Cancer Type Home Pages
+Blog Landing Page (Blog Series)
+Blog Posts
+Infographic
+Cancer Reserach List
+Video
+File (???)
+
+## Steps:
+1. Verify that meta name="robots" content="index" appears in the source code if the Include in search is selected
+2.Verify that meta name="robots" content="noindex" appears in the source code if the Exclude from search is selected
