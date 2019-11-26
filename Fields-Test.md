@@ -35,20 +35,20 @@
 ## Search Engine Restriction Tests
 
 #### Content Types Covered:
-Article
-Press Release
-Cancer Center
-Biography
-Event
-Mini Landing Page
-Home & Landing Page
-Cancer Type Home Pages
-Blog Landing Page (Blog Series)
-Blog Posts
-Infographic
-Cancer Reserach List
-Video
-File (???)
+- [ ] Article
+- [ ] Press Release
+- [ ] Cancer Center
+- [ ] Biography
+- [ ] Event
+- [ ] Mini Landing Page
+- [ ] Home & Landing Page
+- [ ] Cancer Type Home Pages
+- [ ] Blog Landing Page (Blog Series)
+- [ ] Blog Posts
+- [ ] Infographic
+- [ ] Cancer Reserach List
+- [ ] Video
+
 
 ## Steps:
 1. Verify that meta name="robots" content="index" appears in the source code if the Include in search is selected
