@@ -1,3 +1,9 @@
+* [Initial CTS Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/CTS#initial-cts-tests)
+* [Basic Search Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/CTS#basic-search-tests)
+* [Basic Search Functionality Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/CTS#basic-search-functionality-tests)
+***
+
+## Initial CTS Tests
 
 #### Content Types Covered:
 * CTS Basic Search form
