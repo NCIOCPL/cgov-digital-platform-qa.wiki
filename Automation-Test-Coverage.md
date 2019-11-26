@@ -39,4 +39,4 @@ This page will contain the coverage of all of the automation tests.
 
 ## [CTS](CTS)
 
-* [Initial CTS Tests](Basic-CTS)
+* [Initial CTS Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/CTS#initial-cts-tests)
