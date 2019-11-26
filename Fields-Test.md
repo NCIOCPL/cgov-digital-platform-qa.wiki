@@ -52,5 +52,5 @@
 
 ## Steps:
 
- 1. Verify that meta name="robots" content="index" appears in the source code if the Include in search is selected
- 2.Verify that meta name="robots" content="noindex" appears in the source code if the Exclude from search is selected
+1. Verify that meta name="robots" content="index" appears in the source code if the Include in search is selected
+2.Verify that meta name="robots" content="noindex" appears in the source code if the Exclude from search is selected
