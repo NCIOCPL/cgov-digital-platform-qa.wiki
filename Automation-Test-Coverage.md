@@ -39,4 +39,4 @@ This page will contain the coverage of all of the automation tests.
 
 ## [CTS](CTS)
 
-* [Basic CTS Tests](Basic-CTS)
+* [Initial CTS Tests](Basic-CTS)
