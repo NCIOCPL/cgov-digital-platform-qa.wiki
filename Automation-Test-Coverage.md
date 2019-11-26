@@ -23,7 +23,7 @@ This page will contain the coverage of all of the automation tests.
 * [DC Terms Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Meta-Data#dc-terms-tests)
 ***
 
-## [Fields](Fields)
+## [Fields](Fields Tests)
 
 * [Citations Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Fields-Test#citation-tests)
 * [Search Engine Restriction Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Fields-Test#search-engine-restriction-tests)
