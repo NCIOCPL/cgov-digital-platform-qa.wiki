@@ -31,5 +31,8 @@ This page will contain the coverage of all of the automation tests.
 
 ## [Image](Image)
 
-* [Lead Image Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Meta-Data#lead-image-tests)
+* [Lead Image Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Image#lead-image-tests)
+* [Promo Image Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Image#promo-image-tests)
+* [Lead Image Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Image#feature-card-tests)
+
 ***
