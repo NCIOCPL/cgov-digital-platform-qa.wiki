@@ -1,5 +1,5 @@
 
-* [Citations Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wikiFields-Test#citations-tests)
+* [Citations Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wikiFields-Test#citation-tests)
 * [Search Engine Restriction Tests](https://github.com/NCIOCPL/cgov-digital-platform-qa/wikiFields-Test#search-engine-restriction-tests)
 ***
 
