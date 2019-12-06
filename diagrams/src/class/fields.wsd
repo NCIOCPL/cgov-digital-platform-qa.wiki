@@ -1,0 +1,42 @@
+@startuml
+
+class CGovField {
+
+    -theField: WebElement
+
+    +CGovField(field WebElement)
+    +setFocus(): void
+    +isVisible(): boolean
+}
+
+class TextField {
+    +TextField(field WebElement)
+
+    +enterText(text: string): void
+    +hitEnter(): void
+}
+TextField <|-- CGovField
+
+class CheckBox {
+    +CheckBox(field WebElement)
+
+    +click(): void
+    +isSelected(): boolean
+}
+CheckBox <|-- CGovField
+
+class Button {
+    +Button(field WebElement)
+
+    click(): void
+}
+Button <|-- CGovField
+
+class AutoSuggestField {
+    +AutoSuggestField(field WebElement)
+
+    +selectItem(text: string): void
+}
+AutoSuggestField <|-- TextField
+
+@enduml

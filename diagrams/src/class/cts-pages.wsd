@@ -1,0 +1,83 @@
+@startuml
+
+class PageObjectBase {
+
+    -browser: WebDriver
+    -config: Confguration
+    -wait: WebDriverWait
+
+    +PageObjectBase(path: string)
+    #PageObjectBase()
+
+    +getPageUrl(): ParsedURL
+    +getPageTitle(): string
+    +expectUrlChange(IPageChangeAction action): void
+
+    #getBrowser(): WebDriver
+}
+
+'' This is actually a public, nested class inside PageObjectBase
+interface IPageChangeAction {
+    operation(): void
+}
+
+class CTS.CTS_Section {
+    isHeaderDisplayed(): boolean
+}
+CTS.CTS_Section <|-- PageObjectBase
+
+class CTS.BasicSearchPage {
+    -age: TextField
+    -zipCode: TextField
+    -keywordText: AutoSuggestField
+    -searchButton: Button
+    -zipAlert: Something
+    -ageAlert: Something
+
+    +BasicSearchPage(WebElement)
+
+    +getAgeField(): TextField
+    +getZipCodeField(): TextField
+    +getKeywordField(): AutoSuggestField
+    +getSearchButton(): Button
+    +getZipAlert(): Something
+    +getAgeAlert(): Something
+
+    +hitEnterOnField(field: TextField): CTSSearchNavigationResult
+}
+CTS.BasicSearchPage <|-- CTS.CTS_Section
+
+class CTS.AdvancedSearchPage {
+
+}
+CTS.AdvancedSearchPage <|-- CTS.CTS_Section
+
+class CTS.SearchResultsPage {
+
+}
+CTS.SearchResultsPage <|-- CTS.CTS_Section
+
+class CTS.TrialDetailsPage {
+
+}
+CTS.TrialDetailsPage <|-- CTS.CTS_Section
+
+class NavigationResult {
+    +NavigationResult(browser: WebDriver)
+ 
+    +getPageUrl(): ParsedURL
+    +getParameterValue(name: string): string
+}
+
+class CTSSearchNavigationResult {
+    +CTSSearchNavigationResult(browser: WebDriver)
+
+    +getAgeParameter(): string
+    +getZipParameter(): string
+    +getKeywordParameter(): string
+    +getCancerType(): string[]
+    +getResultListType(): int
+}
+CTSSearchNavigationResult <|-- NavigationResult
+
+@enduml
