@@ -1,13 +1,18 @@
 @startuml
 
+class Component{
+    +isVisible(): boolean
+}
+
+
 class CGovField {
 
     -theField: WebElement
 
     +CGovField(field WebElement)
     +setFocus(): void
-    +isVisible(): boolean
 }
+CGovField <|-- Component
 
 class TextField {
     +TextField(field WebElement)
@@ -38,5 +43,23 @@ class AutoSuggestField {
     +selectItem(text: string): void
 }
 AutoSuggestField <|-- TextField
+
+
+class Accordian {
+}
+Accordian <|-- Component
+
+
+class Delighter {
+}
+Delighter <|-- Component
+
+class ErrorDisplay{
+}
+ErrorDisplay <|-- Component
+
+class Pager{
+}
+Pager <|-- Component
 
 @enduml
