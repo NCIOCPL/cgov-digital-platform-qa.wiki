@@ -15,6 +15,8 @@ Test# | Test Name | Contents Types | Owner
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
 [#76](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/76)  | PDQ Citations |PDQ CIS | Nadia
+[#91](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/91) | Basic Search Form | Clinical Trials Basic Search Form | Kate
+[#92](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/92) | Basic Search Form | Clinical Trials Basic Search Form functionality , Search Results Page | Kate
 
 
 ## Tests In Queue:
@@ -26,8 +28,6 @@ NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Post
 [#18](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/18) | Syndicate | Article |  
 [#47](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/47) | Site Banner | Site wide |
 NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Card Row     Secondary Feature Card Row     Guide Card Row     List Row     Multimedia Row |  
-[#91](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/91) | Basic Search Form | Clinical Trials Basic Search Form
-[#92](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/92) | Basic Search Form | Clinical Trials Basic Search Form functionality , Search Results Page
 [#93](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/93) | Search Results page| Clinical Trials Search Result Page
 [#94](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/94) | Advanced Search Form | Clinical Trials Advanced Search Form
 [#95](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/95) | Advanced Search Form | Clinical Trials Advanced Search Form, Search Results Page
