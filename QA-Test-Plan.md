@@ -63,3 +63,4 @@ Test# | Test Name | Contents Types |
 [#68](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/68) | Content Request for testing the Exclude From Search Feature
 [#136](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/136) |Content Request for Syndicate |
 [#140](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/140)|Content Request for Collapsible Nodes|
+[#159](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/140)|Content Request for External Card on Recommended Content|
