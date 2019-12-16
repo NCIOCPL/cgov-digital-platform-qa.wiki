@@ -26,7 +26,8 @@ NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Post
 [#18](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/18) | Syndicate | Article |  
 [#47](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/47) | Site Banner | Site wide |
 NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Card Row     Secondary Feature Card Row     Guide Card Row     List Row     Multimedia Row |  
-[#91](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/91) | CT Basic Search Form | 
+[#91](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/91) | Basic Search Form | Clinical Trials Basic Search Form
+[#92](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/92) | Basic Search Form | Clinical Trials Basic Search Form functionality | Search Results Page
 
 ## Tests Low Priority:
 Test# | Test Name | Contents Types | 
