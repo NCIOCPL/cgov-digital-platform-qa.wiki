@@ -7,8 +7,8 @@ Test# | Test Name | Contents Types | Owner
 [#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | Supriya 
 [#90](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/90)  | SEO Metadata | Metadata tags |Kate
 [#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  |Managed List|Home page,Landing pages,Mini Landing Pages | Nadia
-[#22](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/22) | Recommended Content | Blog #2019  |  
-NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Card Row     Secondary Feature Card Row     Guide Card Row     List Row     Multimedia Row |  
+[#22](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/22) | Recommended Content | Blog #2019  | Supriya 
+
 
 
 ## In Progress tests:
@@ -25,6 +25,7 @@ NA| Dates | Blog post date display     Press Releases date display     PDQ CIS a
 NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Posts)     Press Release Pager (only appears when there are more than 20 press   releases) |  
 [#18](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/18) | Syndicate | Article |  
 [#47](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/47) | Site Banner | Site wide |
+NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Card Row     Secondary Feature Card Row     Guide Card Row     List Row     Multimedia Row |  
 
 ## Tests Low Priority:
 Test# | Test Name | Contents Types | 
