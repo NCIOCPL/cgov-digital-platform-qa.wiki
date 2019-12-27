@@ -11,7 +11,7 @@ This page contains the description of framework structure, including namespace c
 ## [configuration](configuration)
 
 ### config.properties 
- Property file to store Test configuration. Includes properties: 
+ Property file to store Test configuration. Values may be overridden by creating a local config.override.properties file. Includes properties: 
 * _environment_ - to specify environment to test (dev, stage, local)
 * _screen breakpoints_
 * _browser.active_ - to specify browser instance to test with (chrome, chromeheadless, firefox, firefoxheadless)
