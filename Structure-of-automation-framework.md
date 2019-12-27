@@ -23,6 +23,11 @@ This page contains the description of framework structure, including namespace c
 ## main->java->gov->cancer-> framework
 
 ### AutoSuggestHelper class 
+Helper class for selecting an entry from an autosuggest list. Requires a WebDriver instance and element representing text field to select from. 
+
+*SelectExact - method to select an option from a dropdown autosuggested table. Requires an 'exact' text to send to the textField and css selector of items in drop down table. It sends 'exact' text to the form, then waits until autosuggested option elements are displayed on a page, presses a 'Arrow Down' key and then presses 'Enter' key.
+
+
 ### Breakpoint
 ### BrowserManager
 ### ClickUtil
