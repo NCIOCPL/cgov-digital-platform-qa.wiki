@@ -10,7 +10,8 @@ This page contains the description of framework structure, including namespace c
 
 ## [configuration](configuration)
 
-### config.properties - property file to store Test configuration. Includes properties: 
+### config.properties 
+ Property file to store Test configuration. Includes properties: 
 * environment - to specify environment to test (dev, stage, local)
 * screen breakpoints
 * browser.active - to specify browser instance to test with (chrome, chromeheadless, firefox, firefoxheadless)
