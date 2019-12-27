@@ -8,3 +8,5 @@ This page contains the description of framework structure, including namespace c
 * [target](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Structure-of-automation-framework#target)
 * [test-data](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Structure-of-automation-framework#test-data)
 
+## [configuration](configuration)
+
