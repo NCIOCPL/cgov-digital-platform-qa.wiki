@@ -18,3 +18,6 @@ This page contains the description of framework structure, including namespace c
 * _timeout.implicit_ - used to specify default timeout for WebDriver implicit wait
 * _timeout.mousewait_ - used to specify default value for Action class, used to perform mouse action (e.g. hover)
 
+
+## [src](src)
+## main->java->gov->cancer-> framework
