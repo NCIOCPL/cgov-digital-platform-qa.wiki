@@ -15,6 +15,6 @@ This page contains the description of framework structure, including namespace c
 * _environment_ - to specify environment to test (dev, stage, local)
 * _screen breakpoints_
 * _browser.active_ - to specify browser instance to test with (chrome, chromeheadless, firefox, firefoxheadless)
-* _timeout.implici_t - used to specify default timeout for WebDriver implicit wait
+* _timeout.implicit_ - used to specify default timeout for WebDriver implicit wait
 * _timeout.mousewait_ - used to specify default value for Action class, used to perform mouse action (e.g. hover)
 
