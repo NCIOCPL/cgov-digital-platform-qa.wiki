@@ -3,8 +3,8 @@ This page contains the description of framework structure, including namespace c
 ## Packages Structure
 
 * [configuration](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Structure-of-automation-framework#configuration)
-* [src->framework](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Structure-of-automation-framework#src->framework)
-* [src->pageobject](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Structure-of-automation-framework#src->pageobject)
+* [framework](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Structure-of-automation-framework#framework)
+* [pageobject](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Structure-of-automation-framework#pageobject)
 * [suites](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Structure-of-automation-framework#suites)
 * [target](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Structure-of-automation-framework#target)
 * [test-data](https://github.com/NCIOCPL/cgov-digital-platform-qa/wiki/Structure-of-automation-framework#test-data)
@@ -20,8 +20,8 @@ This page contains the description of framework structure, including namespace c
 * _timeout.mousewait_ - used to specify default value for Action class, used to perform mouse action (e.g. hover)
 
 
-## [src->framework](src->framework)
-## main->java->gov->cancer-> framework
+## [framework](framework)
+## src->main->java->gov->cancer-> framework
 
 ### AutoSuggestHelper class 
 Helper class for selecting an entry from an autosuggest list. Requires a WebDriver instance and element representing text field to select from. 
@@ -44,4 +44,4 @@ Helper class for selecting an entry from an autosuggest list. Requires a WebDriv
 ### ScrollUtil
 ### WaitUtil
 
-## [src->pageobject](src->pageobject)
+## [pageobject](pageobject)
