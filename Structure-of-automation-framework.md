@@ -21,3 +21,19 @@ This page contains the description of framework structure, including namespace c
 
 ## [src](src)
 ## main->java->gov->cancer-> framework
+
+### AutoSuggestHelper class 
+### Breakpoint
+### BrowserManager
+### ClickUtil
+### Configuration
+### ElementChange
+### ElementHelper
+### ExcellDataReader
+### ExcellWorksheet
+### IResize 
+### LinkHelper
+### MouseActionHelper
+### ParsedURL
+### ScrollUtil
+### WaitUtil
