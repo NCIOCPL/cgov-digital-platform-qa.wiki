@@ -4,19 +4,17 @@
 ## Ready for Review:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
-[#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | Supriya 
-[#90](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/90)  | SEO Metadata | Metadata tags |Kate
-[#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  |Managed List|Home page,Landing pages,Mini Landing Pages | Nadia
-[#22](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/22) | Recommended Content | Blog #2019  | Supriya 
+[#91](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/91) | Basic Search Form | Clinical Trials Basic Search Form | Supriya
+
 
 
 
 ## In Progress tests:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
-[#76](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/76)  | PDQ Citations |PDQ CIS | Nadia
-[#91](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/91) | Basic Search Form | Clinical Trials Basic Search Form | Kate
-[#92](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/92) | Basic Search Form | Clinical Trials Basic Search Form functionality , Search Results Page | Kate
+[#94](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/94) | Advanced Search Form | Clinical Trials Advanced Search Form
+[#95](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/95) | Advanced Search Form | Clinical Trials Advanced Search Form, Search Results Page
+[#73](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/73) | On this Page | Articles, PDQ Cancer Info Summaries  | Supriya 
 
 
 ## Tests In Queue:
@@ -28,10 +26,9 @@ NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Post
 [#18](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/18) | Syndicate | Article |  
 [#47](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/47) | Site Banner | Site wide |
 NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Card Row     Secondary Feature Card Row     Guide Card Row     List Row     Multimedia Row |  
-[#93](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/93) | Search Results page| Clinical Trials Search Result Page
-[#94](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/94) | Advanced Search Form | Clinical Trials Advanced Search Form
-[#95](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/95) | Advanced Search Form | Clinical Trials Advanced Search Form, Search Results Page
-[#97](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/97) | Trial Description page| Clinical Trials trial Description Page
+
+
+
 
 ## Tests Low Priority:
 Test# | Test Name | Contents Types | 
@@ -58,6 +55,13 @@ Test# | Test Name | Contents Types | Completed By
 [#43](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/43)  | Feature Card |  Used for feature cards | Supriya
 [#50](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/50)  | Breadcrumb | All pages except Home and Landing Pages  |  Supriya
 [#48](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/48)  | Mega Menu |  All Pages with Mega Menu |  Kate
+[#90](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/90)  | SEO Metadata | Metadata tags |Kate
+[#38](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/38)  |Managed List|Home page,Landing pages,Mini Landing Pages | Nadia
+[#22](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/22) | Recommended Content | Blog #2019  | Supriya 
+[#76](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/76)  | PDQ Citations |PDQ CIS | Nadia
+[#92](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/92) | Basic Search Form | Clinical Trials Basic Search Form functionality , Search Results Page | Kate
+[#97](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/97) | Trial Description page| Clinical Trials trial Description Page | Kate
+[#93](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/93) | Search Results page| Clinical Trials Search Result Page | Kate
 
 
 ## Test Data tickets:
