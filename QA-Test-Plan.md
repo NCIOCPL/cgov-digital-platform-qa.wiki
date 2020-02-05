@@ -27,8 +27,9 @@ NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Post
 [#18](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/18) | Syndicate | Article |  
 [#47](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/47) | Site Banner | Site wide |
 NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Card Row     Secondary Feature Card Row     Guide Card Row     List Row     Multimedia Row |
-NA | Analytics | Site Wide |  
+[#195](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/195) | Analytics | Site Wide |  
 [#194](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/194)| Redirects status code | Site Wide
+[#40](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/40)  | Pretty URL | All content types with Pretty Url  | 
 
 
 
@@ -36,7 +37,7 @@ NA | Analytics | Site Wide |  
 ## Tests Low Priority:
 Test# | Test Name | Contents Types | 
 -- | -- | -- |
-[#40](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/40)  | Pretty URL | All content types with Pretty Url  | 
+
 
  
 
