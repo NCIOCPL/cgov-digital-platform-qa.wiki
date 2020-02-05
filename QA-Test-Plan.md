@@ -4,7 +4,7 @@
 ## Ready for Review:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
-[#192](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/189) |Advanced Form Drug Treatment Section| Supriya
+[#192](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/189) ||Advanced Form Drug Treatment Section| Supriya
 
 
 
