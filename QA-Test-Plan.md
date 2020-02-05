@@ -28,6 +28,7 @@ NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Post
 [#47](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/47) | Site Banner | Site wide |
 NA | Home/Landing Pages | Desktop and Tablet Hero Banners     Primary Feature Card Row     Secondary Feature Card Row     Guide Card Row     List Row     Multimedia Row |
 NA | Analytics | Site Wide |  
+[#194](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/194)| Redirects status code | Site Wide
 
 
 
