@@ -21,6 +21,7 @@ Test# | Test Name | Contents Types | Owner
 Test# | Test Name | Contents Types | 
 -- | -- | -- |
 [#63](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/63)| Media links for related resources |   |  
+[#65](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/64) | Pop-Ups for Page Option| Article, Biography, Blog Post, Cancer Research List Page, Cancer Center, Event, Press Release, PDQ Cancer Info Summary, Blog Series, CTHP, Home & Landing Page, Mini Landing Page, Infographic, Video
 NA| Dates | Blog post date display     Press Releases date display     PDQ CIS and DIS date display |  
 NA | Pagers | Blog Post (Previous/Next   Post)     Blog Series (Older/Newer Posts)     Press Release Pager (only appears when there are more than 20 press   releases) |  
 [#18](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/18) | Syndicate | Article |  
