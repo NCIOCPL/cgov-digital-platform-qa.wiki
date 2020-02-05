@@ -4,7 +4,7 @@
 ## Ready for Review:
 Test# | Test Name | Contents Types | Owner
 -- | -- | -- | --
-[#91](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/91) | Basic Search Form | Clinical Trials Basic Search Form | Supriya
+[#192](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/189) |Advanced Form Drug Treatment Section| Supriya
 
 
 
@@ -62,6 +62,7 @@ Test# | Test Name | Contents Types | Completed By
 [#92](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/92) | Basic Search Form | Clinical Trials Basic Search Form functionality , Search Results Page | Kate
 [#97](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/97) | Trial Description page| Clinical Trials trial Description Page | Kate
 [#93](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/93) | Search Results page| Clinical Trials Search Result Page | Kate
+[#91](https://github.com/NCIOCPL/cgov-digital-platform-qa/issues/91) | Basic Search Form | Clinical Trials Basic Search Form | Supriya
 
 
 ## Test Data tickets:
